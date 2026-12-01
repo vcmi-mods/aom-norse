@@ -1064,7 +1064,6 @@
 							"visitors": true,
 							"rewards": true
 						},
-						"onVisitedMessage": "The fallen have already told their battles to another hero this week.",
 						"rewards": [
 							{
 								"message": "The fallen gather round the long table and tell of their last battle; you learn much from them. (+500 experience)",
@@ -1102,6 +1101,7 @@
 								],
 								"playerBonuses": [
 									{
+										"description": "Mountain Giant Heart %+d",
 										"type": "CREATURE_GROWTH",
 										"val": 1,
 										"subtype": "creatureLevel1",
@@ -1114,6 +1114,7 @@
 										"stacking": "aomNorHeartMountain1"
 									},
 									{
+										"description": "Mountain Giant Heart %+d",
 										"type": "CREATURE_GROWTH",
 										"val": 1,
 										"subtype": "creatureLevel2",
@@ -1126,6 +1127,7 @@
 										"stacking": "aomNorHeartMountain2"
 									},
 									{
+										"description": "Mountain Giant Heart %+d",
 										"type": "CREATURE_GROWTH",
 										"val": 1,
 										"subtype": "creatureLevel3",
@@ -1138,6 +1140,7 @@
 										"stacking": "aomNorHeartMountain3"
 									},
 									{
+										"description": "Mountain Giant Heart %+d",
 										"type": "CREATURE_GROWTH",
 										"val": 1,
 										"subtype": "creatureLevel4",
@@ -1155,6 +1158,7 @@
 										"stacking": "aomNorHeartMarkMountain"
 									},
 									{
+										"description": "Four Giant Hearts %+d",
 										"type": "CREATURE_GROWTH",
 										"val": 1,
 										"subtype": "creatureLevel5",
@@ -1184,6 +1188,7 @@
 										"stacking": "aomNorRagnarokPrize"
 									},
 									{
+										"description": "Four Giant Hearts %+d",
 										"type": "CREATURE_GROWTH",
 										"val": 1,
 										"subtype": "creatureLevel6",
@@ -1213,6 +1218,7 @@
 										"stacking": "aomNorRagnarokPrize"
 									},
 									{
+										"description": "Four Giant Hearts %+d",
 										"type": "CREATURE_GROWTH",
 										"val": 1,
 										"subtype": "creatureLevel7",
@@ -1242,6 +1248,7 @@
 										"stacking": "aomNorRagnarokPrize"
 									},
 									{
+										"description": "Four Giant Hearts %+d",
 										"type": "CREATURE_GROWTH",
 										"val": 1,
 										// Dwelling no. 8 (Titan): the engine only registers creatureLevel1-7, so the built-in subtype name with the same value 8 is used here
@@ -1292,6 +1299,7 @@
 										"stacking": "aomNorHeartMarkRock"
 									},
 									{
+										"description": "Four Giant Hearts %+d",
 										"type": "CREATURE_GROWTH",
 										"val": 1,
 										"subtype": "creatureLevel5",
@@ -1321,6 +1329,7 @@
 										"stacking": "aomNorRagnarokPrize"
 									},
 									{
+										"description": "Four Giant Hearts %+d",
 										"type": "CREATURE_GROWTH",
 										"val": 1,
 										"subtype": "creatureLevel6",
@@ -1350,6 +1359,7 @@
 										"stacking": "aomNorRagnarokPrize"
 									},
 									{
+										"description": "Four Giant Hearts %+d",
 										"type": "CREATURE_GROWTH",
 										"val": 1,
 										"subtype": "creatureLevel7",
@@ -1379,6 +1389,7 @@
 										"stacking": "aomNorRagnarokPrize"
 									},
 									{
+										"description": "Four Giant Hearts %+d",
 										"type": "CREATURE_GROWTH",
 										"val": 1,
 										// Dwelling no. 8 (Titan): the engine only registers creatureLevel1-7, so the built-in subtype name with the same value 8 is used here
@@ -1455,6 +1466,7 @@
 										"stacking": "aomNorHeartMarkFrost"
 									},
 									{
+										"description": "Four Giant Hearts %+d",
 										"type": "CREATURE_GROWTH",
 										"val": 1,
 										"subtype": "creatureLevel5",
@@ -1484,6 +1496,7 @@
 										"stacking": "aomNorRagnarokPrize"
 									},
 									{
+										"description": "Four Giant Hearts %+d",
 										"type": "CREATURE_GROWTH",
 										"val": 1,
 										"subtype": "creatureLevel6",
@@ -1513,6 +1526,7 @@
 										"stacking": "aomNorRagnarokPrize"
 									},
 									{
+										"description": "Four Giant Hearts %+d",
 										"type": "CREATURE_GROWTH",
 										"val": 1,
 										"subtype": "creatureLevel7",
@@ -1542,6 +1556,7 @@
 										"stacking": "aomNorRagnarokPrize"
 									},
 									{
+										"description": "Four Giant Hearts %+d",
 										"type": "CREATURE_GROWTH",
 										"val": 1,
 										// Dwelling no. 8 (Titan): the engine only registers creatureLevel1-7, so the built-in subtype name with the same value 8 is used here
@@ -1618,6 +1633,7 @@
 										"stacking": "aomNorHeartMarkFire"
 									},
 									{
+										"description": "Four Giant Hearts %+d",
 										"type": "CREATURE_GROWTH",
 										"val": 1,
 										"subtype": "creatureLevel5",
@@ -1647,6 +1663,7 @@
 										"stacking": "aomNorRagnarokPrize"
 									},
 									{
+										"description": "Four Giant Hearts %+d",
 										"type": "CREATURE_GROWTH",
 										"val": 1,
 										"subtype": "creatureLevel6",
@@ -1676,6 +1693,7 @@
 										"stacking": "aomNorRagnarokPrize"
 									},
 									{
+										"description": "Four Giant Hearts %+d",
 										"type": "CREATURE_GROWTH",
 										"val": 1,
 										"subtype": "creatureLevel7",
@@ -1705,6 +1723,7 @@
 										"stacking": "aomNorRagnarokPrize"
 									},
 									{
+										"description": "Four Giant Hearts %+d",
 										"type": "CREATURE_GROWTH",
 										"val": 1,
 										// Dwelling no. 8 (Titan): the engine only registers creatureLevel1-7, so the built-in subtype name with the same value 8 is used here
@@ -1751,6 +1770,7 @@
 						"blacksmith"
 					],
 					"mode": "normal",
+					"manualHeroVisit": true,
 					"configuration": {
 						"visitMode": "once",
 						"resetParameters": {
@@ -1927,11 +1947,13 @@
 					],
 					"bonuses": [
 						{
+							"description": "Classical Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel1",
 							"val": 2
 						},
 						{
+							"description": "Classical Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel2",
 							"val": 2
@@ -1975,21 +1997,25 @@
 					],
 					"bonuses": [
 						{
+							"description": "Heroic Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel1",
 							"val": 3
 						},
 						{
+							"description": "Heroic Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel2",
 							"val": 3
 						},
 						{
+							"description": "Heroic Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel3",
 							"val": 1
 						},
 						{
+							"description": "Heroic Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel4",
 							"val": 1
@@ -2046,21 +2072,25 @@
 					],
 					"bonuses": [
 						{
+							"description": "Mythic Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel1",
 							"val": 3
 						},
 						{
+							"description": "Mythic Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel2",
 							"val": 3
 						},
 						{
+							"description": "Mythic Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel3",
 							"val": 2
 						},
 						{
+							"description": "Mythic Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel4",
 							"val": 2
@@ -2114,36 +2144,43 @@
 					],
 					"bonuses": [
 						{
+							"description": "Wonder Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel1",
 							"val": 3
 						},
 						{
+							"description": "Wonder Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel2",
 							"val": 3
 						},
 						{
+							"description": "Wonder Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel3",
 							"val": 2
 						},
 						{
+							"description": "Wonder Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel4",
 							"val": 2
 						},
 						{
+							"description": "Wonder Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel5",
 							"val": 1
 						},
 						{
+							"description": "Wonder Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel6",
 							"val": 1
 						},
 						{
+							"description": "Wonder Age %+d",
 							"type": "CREATURE_GROWTH",
 							"subtype": "creatureLevel7",
 							"val": 1

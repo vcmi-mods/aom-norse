@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.0.35",
+	"version": "0.0.36",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-norse",
 	"modType": "Town",
@@ -26,6 +26,10 @@
 			"Einherjar recalled by the Warband appear after the current action ends (fixes a crash on mobile)",
 			"Fenrir's Inferno, Undermine, Spectral Bastion, Healing Spring and Dwarven Armor show their own cursor while choosing the target; Gate of the Nine Worlds shows how many giants arrive",
 			"Shorter hero specialty names: Favor: Wolves, Einherjar Call, Loki's Illusion"
+		],
+		"0.0.36": [
+			"Stack experience: the Speed bonus at rank 10 is now +2 (was +1)",
+			"The age bonuses and the Giant Heart bonuses now show their name in bonus lists"
 		]
 	},
 	"creatures": [
