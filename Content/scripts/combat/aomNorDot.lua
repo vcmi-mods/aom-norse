@@ -1,5 +1,5 @@
 -- Damage over time of Norse god powers: battle script attached by the aomNorDot spell effect. Takes val damage at the start of each round (addInfo.school is the element; units immune to that school are unaffected).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

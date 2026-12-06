@@ -1,7 +1,7 @@
 -- Golden Boar: Freyr's creative specialty. At battle start Gullinbursti is summoned on our side to fight for us, count 1 + hero level / 8 (rounded down);
 -- it is a summon: it leaves after the battle, never goes to towns and cannot be recruited.
--- Setup: COMBAT_EVENT_TRIGGER in the hero specialty (inherited by the whole army); the hero level comes from AOM_NOR_HERO_LEVEL (TIMES_HERO_LEVEL) in the same specialty.
-local Base = require("combat/combatScript")
+-- Setup: BATTLE_EVENT_TRIGGER in the hero specialty (inherited by the whole army); the hero level comes from AOM_NOR_HERO_LEVEL (TIMES_HERO_LEVEL) in the same specialty.
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

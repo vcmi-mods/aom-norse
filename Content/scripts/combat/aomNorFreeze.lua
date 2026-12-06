@@ -1,6 +1,6 @@
 -- Freezing Strike (Primordial Frost Giant): once per battle, an attack (not retaliation) freezes the target, which loses its next turn.
 -- nTurns is decreased at the end of this round, so turns+1 is applied: the target cannot act or retaliate for the rest of this round and the whole next one.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/nor/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomNorRlThunderShawl_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomNorRlThunderShawl_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomNorRlThunderShawl_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomNorRlThunderShawl_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomNorRlThunderShawl_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomNorRlThunderShawl_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomNorRlThunderShawl_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomNorRlThunderShawl_7.png"
+		}
+	]
+}

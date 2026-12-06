@@ -1,5 +1,5 @@
 -- Favor: the hero specialty style shared by all Age of Mythology towns (Norse version, adapted from the Atlantean aomFavor.lua).
--- Set up as a COMBAT_EVENT_TRIGGER in the hero specialty (inherited by the whole army), addInfo:
+-- Set up as a BATTLE_EVENT_TRIGGER in the hero specialty (inherited by the whole army), addInfo:
 --   creatures  the hero's specialty creatures (identifiers of every form)
 --   patron     patron minor god (for the minor blessing)
 --   god        major god of the hero class: "thor", "odin", "loki", "freyr" (for the god power)
@@ -16,7 +16,7 @@
 --   tier 1  Divinity: specialty creatures ignore 15% of the target's Defense for 2 rounds
 --   tier 2  minor blessing: by patron
 --   tier 3  god power: by god
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

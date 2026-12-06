@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/nor/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomNorRlSvadilfari_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomNorRlSvadilfari_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomNorRlSvadilfari_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomNorRlSvadilfari_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomNorRlSvadilfari_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomNorRlSvadilfari_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomNorRlSvadilfari_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomNorRlSvadilfari_7.png"
+		}
+	]
+}

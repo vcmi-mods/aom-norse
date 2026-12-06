@@ -1,7 +1,7 @@
 -- Rune Forging (base skill of the Norse Rune Smith commander): at battle start and each round start one of our melee stacks gets a rune, +val Attack and Defense each, at most max runes per stack.
 -- Choice: our living melee stacks (not shooters, war machines, Battering Rams, arrow towers or the commander itself); fewest runes first, ties go to the stack with the most total health.
 -- The attack/defense bonuses and the visible marker AOM_NOR_RUNE use one stacking group each, so every new rune replaces the total and nothing piles up.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

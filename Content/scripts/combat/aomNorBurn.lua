@@ -1,6 +1,6 @@
 -- Breath after-damage (the Flame Fafnir's burning, the Ginnungagap Titan's frost-and-fire): after each attack every target hit takes elemental damage equal to val% of that damage.
 -- addInfo.schools = list of elements ("fire", "water"), each counted once; a target immune to that school skips that part.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

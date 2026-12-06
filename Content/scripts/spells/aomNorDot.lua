@@ -30,11 +30,11 @@ function Script:apply(mechanics, server, target)
 		local per = unit and Sac.scale(mechanics, math.floor(mechanics:adjustEffectValue(unit) * (self.factor or 0.5))) or 0
 		if unit and unit:isAlive() and per > 0 then
 			-- the same spell lands on this stack again: remove the old one first (the engine updates a bonus of the same source in place without changing its value), keep the larger
-			local old = unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == spellKey end)
+			local old = unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == spellKey end)
 			for i = 1, old:size() do per = math.max(per, old:getBonus(i):getVal()) end
 			if old:size() > 0 then server:removeUnitBonuses(battle, unit, old) end
 			server:addUnitBonus(battle, unit, {
-				type = "COMBAT_EVENT_TRIGGER", subtype = "aomNorDot", val = per,
+				type = "BATTLE_EVENT_TRIGGER", subtype = "aomNorDot", val = per,
 				duration = ENUM.BonusDuration.nTurns, turns = turns,
 				sourceType = ENUM.BonusSource.spellEffect, sourceID = spellKey, sourceSecondaryID = mechanics:getEffectLevel(), stacking = spellKey,
 				addInfo = { school = self.school or "fire" }

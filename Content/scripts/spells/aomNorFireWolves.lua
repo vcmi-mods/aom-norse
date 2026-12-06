@@ -16,7 +16,7 @@ function Script:applicableTarget(mechanics, problem, target) return true end
 
 local function trigger(server, battle, u, role, left, spellKey, level)
 	server:addUnitBonus(battle, u, {
-		type = "COMBAT_EVENT_TRIGGER", subtype = "aomNorFireWolf", val = left,
+		type = "BATTLE_EVENT_TRIGGER", subtype = "aomNorFireWolf", val = left,
 		duration = ENUM.BonusDuration.oneBattle, hidden = true,
 		sourceType = ENUM.BonusSource.spellEffect, sourceID = spellKey, sourceSecondaryID = level or 0, stacking = "aomNorFireWolf_" .. role,
 		addInfo = { role = role }
@@ -47,7 +47,7 @@ function Script:apply(mechanics, server, target)
 			if nu == nil then nu = battle:getUnitByPos(pos, true) end
 			if nu then trigger(server, battle, nu, "wolf", turns, spellKey, mechanics:getEffectLevel()) fx[#fx + 1] = { unit = nu } end
 		elseif key:match("Fire$") and key:match("^aomNorWolf") then
-			local old = u:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomNorFireWolf_wolf" end)
+			local old = u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomNorFireWolf_wolf" end)
 			if old:size() > 0 then server:removeUnitBonuses(battle, u, old) end
 			trigger(server, battle, u, "wolf", turns, spellKey, mechanics:getEffectLevel())
 		end
@@ -55,7 +55,7 @@ function Script:apply(mechanics, server, target)
 	if #fx > 0 then
 		-- all enemies get the "watch", so the fire wolves turn back before the enemy is wiped out
 		for _, e in ipairs(battle:getUnitsIf(function(e) return e:isAlive() and e:getSide() ~= side end)) do
-			if e:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomNorFireWolf_watch" end):size() == 0 then
+			if e:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomNorFireWolf_watch" end):size() == 0 then
 				trigger(server, battle, e, "watch", 0, spellKey, mechanics:getEffectLevel())
 			end
 		end

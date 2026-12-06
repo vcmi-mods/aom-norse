@@ -3,7 +3,7 @@
 -- The engine removes dead summons from the battlefield at once (ghost), so looking for our dead ravens found nothing and the ravens never came back.
 -- Instead the commander records every round how many ravens are alive (AOM_NOR_NEST_N) and whether they are enchanted (AOM_NOR_NEST_E); if at round start we have no ravens
 -- but a count was recorded, that many are summoned back. Uses spent are stored on the commander (AOM_NOR_NEST).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

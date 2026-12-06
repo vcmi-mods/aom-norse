@@ -1,7 +1,7 @@
 -- Twilight Valor (the Norse Rune Smith commander's skill after spell enchantment): after one of our stacks is wiped out, at the start of the next round the other stacks get +val Morale and +attack Attack for turns rounds.
 -- The commander only receives round-start events while alive, so at round start it counts our stacks wiped out so far (not summons, clones or war machines) and triggers when the count went up, at most once per round.
 -- The count already seen is stored on the commander (AOM_NOR_DUSK_SEEN); the bonuses share one stacking group, so a new trigger only refreshes the duration and does not stack.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

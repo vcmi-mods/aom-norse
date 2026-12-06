@@ -630,7 +630,7 @@
 								"subtype": "damageTypeMelee"
 							},
 							"burn": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"val": 10,
 								"duration": "N_TURNS",
 								"subtype": "aomNorBurn",
@@ -705,7 +705,7 @@
 								"subtype": "damageTypeMelee"
 							},
 							"burn": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"val": 15,
 								"duration": "N_TURNS",
 								"subtype": "aomNorBurn",
@@ -733,7 +733,7 @@
 								"subtype": "damageTypeMelee"
 							},
 							"burn": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"val": 20,
 								"duration": "N_TURNS",
 								"subtype": "aomNorBurn",
@@ -1989,7 +1989,7 @@
 						"type": "timed",
 						"bonus": {
 							"gate": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"subtype": "aomNorGate",
 								"val": 1,
 								"duration": "ONE_BATTLE",

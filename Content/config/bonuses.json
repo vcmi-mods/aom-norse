@@ -369,5 +369,18 @@
 	"AOM_NOR_HEART_FIRE": {
 		"hidden": true,
 		"creatureNature": false
+	},
+	"AOM_NOR_RL_ORNLU": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_NOR_RL_LOG": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "Arrow of the Alfar: %d arrow towers deal +%d% damage.",
+			"2": "The Eye of Ornlu marks %d enemy stacks of small troops.",
+			"3": "Ragnarok: %d stacks have fallen; the others have +%d Attack."
+		}
 	}
 }

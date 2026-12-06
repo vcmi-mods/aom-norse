@@ -1,7 +1,7 @@
 -- Gate of the Nine Worlds (Norse Grail spell), per-round settlement: after the cast, at the start of each round the next giant lands on our side, until all four (Mountain, Rock, Frost, Fire) have come.
 -- This battle event is given by the spell's timed effect to our units present at the cast; the budget (AOM_NOR_GATE) and giants landed so far (AOM_NOR_GATE_N) are written by spells/aomNorGate.lua.
 -- Settled once per side per round (like aomReturn.lua): the first unit of a side that finds "own round count > settled round (AOM_NOR_GATE_TICK)" does the landing.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("lib/aomNorGateLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

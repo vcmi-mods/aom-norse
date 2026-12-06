@@ -1,5 +1,5 @@
 -- Per-round settlement of Norse god powers placed on the ground (see spells/aomNorSite.lua): each spring / hill fort is settled once, by the stack with the lowest id that carries it.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
@@ -24,7 +24,7 @@ end
 
 local function myTag(unit, x, y, kind)
 	local found = nil
-	unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b)
+	unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b)
 		local s = b:getStacking() or ""
 		if s:match("@" .. x .. "," .. y .. "$") then found = s end
 		return false
