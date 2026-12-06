@@ -1,8 +1,8 @@
 -- Thor's Hammer: Thor's creative specialty. At the start of each round the hammer strikes the enemy stack with the highest total health for 30 + hero level x 10 damage.
 -- Counts as a level 2 Air spell (lightning): immunities by spell, school, negative effect and level are checked; Air and all-school damage reductions apply, magic resistance as usual.
--- Setup: COMBAT_EVENT_TRIGGER in the hero specialty (inherited by the whole army); the hero level comes from AOM_NOR_HERO_LEVEL (TIMES_HERO_LEVEL) in the same specialty.
+-- Setup: BATTLE_EVENT_TRIGGER in the hero specialty (inherited by the whole army); the hero level comes from AOM_NOR_HERO_LEVEL (TIMES_HERO_LEVEL) in the same specialty.
 -- Strikes once per side per round: as in the Favor script, the hidden SEEN / TICK counters tell whether this side was settled this round.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

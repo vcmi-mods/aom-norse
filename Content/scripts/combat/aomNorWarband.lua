@@ -1,5 +1,5 @@
 -- Einherjar Warband: the Norse faction system (only for troops led by heroes of the Norse classes).
--- Setup: a hidden COMBAT_EVENT_TRIGGER aomNorWarband in every Norse hero's specialty (inherited by the whole army); the hero level comes from
+-- Setup: a hidden BATTLE_EVENT_TRIGGER aomNorWarband in every Norse hero's specialty (inherited by the whole army); the hero level comes from
 -- AOM_NOR_HERO_LEVEL (TIMES_HERO_LEVEL) in the same specialty; the racial skill Warband Oath gives the hero AOM_NOR_OATH = 1/2/3 (Basic/Advanced/Expert).
 --
 -- 1. Warband formations (recomputed from positions at each round start, last that round)
@@ -22,7 +22,7 @@
 -- A side's state is stored on all units of that side that have the script (hidden counters), so nothing is lost when one dies; each round the first unit of the side to trigger settles it once (as with Favor).
 -- Einherjar and stars are not shown on war machines. Battle log: at battle start the number of stars and the round of Ragnarok (or how many stars are missing),
 -- and in rounds where the Einherjar points or recall count changed one line "Einherjar N/M, recalled n/3" (stops after 3 recalls).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

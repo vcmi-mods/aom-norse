@@ -12,7 +12,7 @@
 - 16 god-power spells, plus the Grail spell Gate of the Nine Worlds
 - Town: five Ages, building tree, dwellings, mage guild, animated town screen, hall, map look, siege screen, puzzle map, music and boat; special buildings Jotun Altar, Dwarven Armory and Gjallarhorn; the Yggdrasil Grail
 - Four giant creature banks (Mountain, Rock, Frost and Fire Giants): their hearts are offered at the Jotun Altar for kingdom-wide bonuses
-- Artifacts: the Asgard Hoard set (6 components and 1 combination artifact)
+- Artifacts: the Asgard Hoard set (6 components and 1 combination artifact), and 8 Norse relics that combine into the artifact Ragnarok
 - The Norse Ballista war machine and the Battering Ram, sold weekly at the Dwarven Armory
 - Tavern rumors
 

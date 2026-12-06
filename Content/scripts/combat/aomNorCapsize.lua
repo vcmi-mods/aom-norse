@@ -1,5 +1,5 @@
 -- Capsize (Storm Kraken): +val% damage when attacking two-hex enemies (the kraken overturns great ships and beasts). Retaliation counts too.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 local GROUP = "aomNorCapsize"   -- remove exactly this bonus only (not the damage bonuses of Svinfylking or Ragnarok)

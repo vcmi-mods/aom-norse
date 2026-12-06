@@ -44,7 +44,7 @@ function Script:apply(mechanics, server, target)
 	local tag = mechanics:getSpell():getJsonKey() .. "@" .. hex:getX() .. "," .. hex:getY()
 	for _, u in ipairs(battle:getUnitsIf(function(u) return u:isAlive() and u:getSide() == side and not u:isTurret() end)) do
 		server:addUnitBonus(battle, u, {
-			type = "COMBAT_EVENT_TRIGGER", subtype = "aomNorSite", val = val,
+			type = "BATTLE_EVENT_TRIGGER", subtype = "aomNorSite", val = val,
 			duration = ENUM.BonusDuration.nTurns, turns = turns, hidden = true,
 			sourceType = ENUM.BonusSource.spellEffect, sourceID = mechanics:getSpell():getJsonKey(), sourceSecondaryID = mechanics:getEffectLevel(), stacking = tag,
 			addInfo = { kind = self.kind, x = hex:getX(), y = hex:getY(), radius = self.radius or 2, animation = self.animation or "" }

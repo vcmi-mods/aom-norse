@@ -1,6 +1,6 @@
 -- Berserk Rage (Bear-Skin Berserker): while the stack's remaining health is below half of its battle-start health (self.threshold percent), Attack +val%; removed once healed above it.
 -- The state is the visible bonus AOM_NOR_RAGE (icon, description) plus an attack percentage bonus from the same source; both are added and removed together.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

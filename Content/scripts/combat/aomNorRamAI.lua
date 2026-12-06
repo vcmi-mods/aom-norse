@@ -4,7 +4,7 @@
 --   if it already stands next to a wall part it can ram, it stays (the AI casts Ram Strike itself in its turn: in AI evaluation the spell is valued as damage to enemies, see spells/aomNorRam.lua);
 --   otherwise it walks along passable hexes toward the nearest ramming spot, at most as many steps as its speed (it stops in the moat like any normal move).
 -- Rams of human players are not affected and use Ram Strike as usual.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Ram = require("spells/aomNorRam")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

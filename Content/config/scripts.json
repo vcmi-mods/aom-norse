@@ -1,6 +1,6 @@
 {
 	"aomNorRage": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomNorRage",
 		"patches": [],
 		"priority": 0,
@@ -16,7 +16,7 @@
 		"description": "{Rage}\nAtt +${val}% below half HP"
 	},
 	"aomNorCapsize": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomNorCapsize",
 		"patches": [],
 		"priority": 0,
@@ -28,7 +28,7 @@
 		"description": "{Capsize}\n+${val}% dmg vs two-hex foes"
 	},
 	"aomMend": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomMend",
 		"patches": [],
 		"priority": 0,
@@ -47,7 +47,7 @@
 		"description": "{Mend}\nRound start: heals each\nadjacent ally ${val} HP"
 	},
 	"aomNorBurn": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomNorBurn",
 		"patches": [],
 		"priority": 0,
@@ -66,7 +66,7 @@
 		"description": "{Elemental Burn}\nTarget takes ${val}% of hit\nagain as elemental damage"
 	},
 	"aomNorFreeze": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomNorFreeze",
 		"patches": [],
 		"priority": 0,
@@ -82,7 +82,7 @@
 		"description": "{Freezing Strike}\nOnce per battle, freezes\nthe attacked target 1 round"
 	},
 	"aomNorFavor": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomNorFavor",
 		"patches": [],
 		"priority": 0,
@@ -107,7 +107,7 @@
 		"description": "{Favor}\n+${val}/round, +1 on acting\nA boon at 2/4/7 points"
 	},
 	"aomNorThorHammer": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomNorThorHammer",
 		"patches": [],
 		"priority": 0,
@@ -126,7 +126,7 @@
 		"description": "{Thor's Hammer}\nStrikes strongest foe each\nround: 30 + hero level × 10"
 	},
 	"aomNorLokiIllusion": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomNorLokiIllusion",
 		"patches": [],
 		"priority": 0,
@@ -148,7 +148,7 @@
 		"description": "{Trickster's Illusion}\nCopies strongest foe stack;\nvanishes when hit"
 	},
 	"aomNorFreyrBoar": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomNorFreyrBoar",
 		"patches": [],
 		"priority": 0,
@@ -164,7 +164,7 @@
 		"description": "{Golden Boar}\nGullinbursti joins you\nat the start of battle"
 	},
 	"aomNorWarband": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomNorWarband",
 		"patches": [],
 		"priority": 0,
@@ -279,7 +279,7 @@
 		}
 	},
 	"aomNorSite": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomNorSite",
 		"patches": [],
 		"priority": 0,
@@ -307,7 +307,7 @@
 		"description": "{Divine Site}\nRound effect of Healing\nSpring and Spectral Bastion"
 	},
 	"aomNorFireWolf": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomNorFireWolf",
 		"patches": [],
 		"priority": 0,
@@ -323,7 +323,7 @@
 		"description": "{Fenrir's Fire}\nA fire wolf while\nFenrir's Inferno burns"
 	},
 	"aomNorDot": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomNorDot",
 		"patches": [],
 		"priority": 0,
@@ -362,7 +362,7 @@
 		"description": "{Ram Strike}\nIn sieges rams adjacent\ngate, wall, tower or keep"
 	},
 	"aomNorRamAI": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomNorRamAI",
 		"patches": [],
 		"priority": 0,
@@ -382,7 +382,7 @@
 		}
 	},
 	"aomNorGate": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomNorGate",
 		"patches": [],
 		"priority": 0,
@@ -402,7 +402,7 @@
 		}
 	},
 	"aomNorRune": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomNorRune",
 		"patches": [],
 		"priority": 0,
@@ -418,7 +418,7 @@
 		"description": "{Rune Forging}\nRunes a melee stack/round\nAtt/Def +${val}, max ${max}"
 	},
 	"aomNorDusk": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomNorDusk",
 		"patches": [],
 		"priority": 0,
@@ -437,7 +437,7 @@
 		"description": "{Twilight Valor}\nAlly dies: Morale +${val},\nAtt +${attack} ${turns} rnds"
 	},
 	"aomNorNest": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomNorNest",
 		"patches": [],
 		"priority": 0,
@@ -454,5 +454,21 @@
 			"additionalProperties": false
 		},
 		"description": "{Return to Nest}\nWiped out: back next round\n${val}x/battle w/ commander"
+	},
+	"aomNorRelic": {
+		"implements": "battleEvent",
+		"script": "combat/aomNorRelic",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mode": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Relic}\nBattle effects of the\nRagnarok pieces"
 	}
 }

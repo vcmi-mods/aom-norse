@@ -1,7 +1,7 @@
 -- Fire wolves of Fenrir's Inferno (see spells/aomNorFireWolves.lua):
 --   role = wolf (on the fire wolves, val = rounds left): minus one each round start; at 0 they turn back into the same number of wolves
 --   role = watch (on enemies): when an enemy dies and the enemy side has no unit left that keeps the battle going, turn all fire wolves of the other side back first (before the engine ends the battle)
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
@@ -42,7 +42,7 @@ end
 
 function Script:onRoundStart(server, battle, unit, other)
 	if self.role ~= "wolf" or not unit:isAlive() then return end
-	local mine = unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomNorFireWolf_wolf" end)
+	local mine = unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomNorFireWolf_wolf" end)
 	if mine:size() == 0 then return end
 	local left = mine:getBonus(1):getVal() - 1
 	if left <= 0 then
@@ -52,7 +52,7 @@ function Script:onRoundStart(server, battle, unit, other)
 		return
 	end
 	server:removeUnitBonuses(battle, unit, mine)
-	server:addUnitBonus(battle, unit, { type = "COMBAT_EVENT_TRIGGER", subtype = "aomNorFireWolf", val = left, duration = ENUM.BonusDuration.oneBattle, hidden = true,
+	server:addUnitBonus(battle, unit, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomNorFireWolf", val = left, duration = ENUM.BonusDuration.oneBattle, hidden = true,
 		sourceType = ENUM.BonusSource.spellEffect, sourceSecondaryID = 0, stacking = "aomNorFireWolf_wolf", addInfo = { role = "wolf" } }, false)
 end
 

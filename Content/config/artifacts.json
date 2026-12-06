@@ -371,5 +371,405 @@
 			"map": "aom/nor/artifacts/map/aomNorAsgardHoard.json",
 			"scenarioBonus": "aom/nor/artifacts/bonus/aomNorAsgardHoard.png"
 		}
+	},
+	"aomNorRlTyr": {
+		"text": {
+			"name": "Edge of Tyr",
+			"description": "{Edge of Tyr}\n\n+3 Attack; your melee troops heal 10% of the damage they deal (not for troops that already drain life).\n\nPart of the Ragnarok.",
+			"event": "The short sword of Tyr, its blade covered in runes. He put his hand in Fenrir's mouth so the gods could bind the wolf, and ever after held his sword with his one hand."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "RIGHT_HAND",
+		"class": "MAJOR",
+		"value": 8000,
+		"bonuses": {
+			"attack": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"valueType": "BASE_NUMBER",
+				"subtype": "attack"
+			},
+			"drain": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "lifeDrain",
+				"val": 10,
+				"limiters": [
+					"allOf",
+					"CREATURES_ONLY",
+					[
+						"noneOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "SHOOTER"
+						}
+					],
+					[
+						"noneOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "BATTLE_EVENT_TRIGGER",
+							"bonusSubtype": "lifeDrain",
+							"bonusSourceType": "CREATURE_ABILITY"
+						}
+					]
+				]
+			}
+		},
+		"graphics": {
+			"image": "aom/nor/artifacts/backpack/aomNorRlTyr.png",
+			"map": "aom/nor/artifacts/map/aomNorRlTyr.json",
+			"scenarioBonus": "aom/nor/artifacts/bonus/aomNorRlTyr.png"
+		}
+	},
+	"aomNorRlSvadilfari": {
+		"text": {
+			"name": "Sledge of Svadilfari",
+			"description": "{Sledge of Svadilfari}\n\n+400 land movement.\n\nPart of the Ragnarok.",
+			"event": "A wooden sledge with a dressed wall-stone still lashed to it. The stones Svadilfari hauled in a single night nearly won Freyja for the giant builder."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4000,
+		"bonuses": {
+			"move": {
+				"type": "MOVEMENT",
+				"val": 400,
+				"valueType": "ADDITIVE_VALUE",
+				"subtype": "heroMovementLand"
+			}
+		},
+		"graphics": {
+			"image": "aom/nor/artifacts/backpack/aomNorRlSvadilfari.png",
+			"map": "aom/nor/artifacts/map/aomNorRlSvadilfari.json",
+			"scenarioBonus": "aom/nor/artifacts/bonus/aomNorRlSvadilfari.png"
+		}
+	},
+	"aomNorRlOseberg": {
+		"text": {
+			"name": "Oseberg Cart",
+			"description": "{Oseberg Cart}\n\n+300 land movement; trading in your towns counts one extra marketplace.\n\nPart of the Ragnarok.",
+			"event": "A wooden cart carved all over with beasts and knotwork, buried with the Oseberg ship. It carried the lady's goods on her road to the underworld."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4500,
+		"bonuses": {
+			"move": {
+				"type": "MOVEMENT",
+				"val": 300,
+				"valueType": "ADDITIVE_VALUE",
+				"subtype": "heroMovementLand"
+			},
+			"market": {
+				"type": "MARKETPLACE_ACCESS",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"propagator": "PLAYER"
+			}
+		},
+		"graphics": {
+			"image": "aom/nor/artifacts/backpack/aomNorRlOseberg.png",
+			"map": "aom/nor/artifacts/map/aomNorRlOseberg.json",
+			"scenarioBonus": "aom/nor/artifacts/bonus/aomNorRlOseberg.png"
+		}
+	},
+	"aomNorRlNaglfar": {
+		"text": {
+			"name": "Naglfar",
+			"description": "{Naglfar}\n\nNecromancy raises 5% more.\n\nPart of the Ragnarok.",
+			"event": "A model of the black ship built from dead men's nails. On the day of Ragnarok Naglfar carries the giants and the dead to the gods' last battle."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MAJOR",
+		"value": 6000,
+		"bonuses": {
+			"raise": {
+				"type": "UNDEAD_RAISE_PERCENTAGE",
+				"val": 5,
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"graphics": {
+			"image": "aom/nor/artifacts/backpack/aomNorRlNaglfar.png",
+			"map": "aom/nor/artifacts/map/aomNorRlNaglfar.json",
+			"scenarioBonus": "aom/nor/artifacts/bonus/aomNorRlNaglfar.png"
+		}
+	},
+	"aomNorRlAlfarArrow": {
+		"text": {
+			"name": "Arrow of the Alfar",
+			"description": "{Arrow of the Alfar}\n\nWhen defending a town, your arrow towers deal 25% more damage.\n\nPart of the Ragnarok.",
+			"event": "A silver-fletched arrow of the light elves that glows even in the dark. The archers of Alfheim never miss."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4000,
+		"bonuses": {
+			"towers": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomNorRelic",
+				"val": 25,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomNorRelic_alfar",
+				"addInfo": {
+					"mode": "alfar"
+				}
+			}
+		},
+		"graphics": {
+			"image": "aom/nor/artifacts/backpack/aomNorRlAlfarArrow.png",
+			"map": "aom/nor/artifacts/map/aomNorRlAlfarArrow.json",
+			"scenarioBonus": "aom/nor/artifacts/bonus/aomNorRlAlfarArrow.png"
+		}
+	},
+	"aomNorRlOrnluEye": {
+		"text": {
+			"name": "Eye of Ornlu",
+			"description": "{Eye of Ornlu}\n\nYour troops deal 15% more damage to enemy level 1-3 troops.\n\nPart of the Ragnarok.",
+			"event": "An amber wolf's eye set in a silver pendant. Ornlu the wolf king and his pack always fall on the stragglers first."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "NECK",
+		"class": "MINOR",
+		"value": 4500,
+		"bonuses": {
+			"mark": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomNorRelic",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomNorRelic_ornlu",
+				"addInfo": {
+					"mode": "ornlu"
+				}
+			},
+			"hate": {
+				"type": "HATES_TRAIT",
+				"subtype": "AOM_NOR_RL_ORNLU",
+				"val": 15,
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"graphics": {
+			"image": "aom/nor/artifacts/backpack/aomNorRlOrnluEye.png",
+			"map": "aom/nor/artifacts/map/aomNorRlOrnluEye.json",
+			"scenarioBonus": "aom/nor/artifacts/bonus/aomNorRlOrnluEye.png"
+		}
+	},
+	"aomNorRlBoarTusk": {
+		"text": {
+			"name": "Tusk of the Iron Boar",
+			"description": "{Tusk of the Iron Boar}\n\nYour cavalry (charging troops) +15% health.\n\nPart of the Ragnarok.",
+			"event": "A curved tusk bound with iron bands, from the kin of Hildisvini, Freyr's war boar. Riders of the north hang one from the saddle."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4500,
+		"bonuses": {
+			"hp": {
+				"type": "STACK_HEALTH",
+				"val": 15,
+				"valueType": "PERCENT_TO_BASE",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "JOUSTING"
+					}
+				]
+			}
+		},
+		"graphics": {
+			"image": "aom/nor/artifacts/backpack/aomNorRlBoarTusk.png",
+			"map": "aom/nor/artifacts/map/aomNorRlBoarTusk.json",
+			"scenarioBonus": "aom/nor/artifacts/bonus/aomNorRlBoarTusk.png"
+		}
+	},
+	"aomNorRlThunderShawl": {
+		"text": {
+			"name": "Thundercloud Shawl",
+			"description": "{Thundercloud Shawl}\n\nYour troops take 10% less ranged damage.\n\nPart of the Ragnarok.",
+			"event": "A shawl woven of grey cloud, little lightnings crackling at its hem. Thor wore it against arrows when he went out giant-hunting."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "SHOULDERS",
+		"class": "MAJOR",
+		"value": 7000,
+		"bonuses": {
+			"ranged": {
+				"type": "GENERAL_DAMAGE_REDUCTION",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"subtype": "damageTypeRanged"
+			}
+		},
+		"graphics": {
+			"image": "aom/nor/artifacts/backpack/aomNorRlThunderShawl.png",
+			"map": "aom/nor/artifacts/map/aomNorRlThunderShawl.json",
+			"scenarioBonus": "aom/nor/artifacts/bonus/aomNorRlThunderShawl.png"
+		}
+	},
+	"aomNorRlRagnarok": {
+		"text": {
+			"name": "Ragnarok",
+			"description": "{Ragnarok}\n\n+3 Attack; your melee troops heal 10% of the damage they deal (not for troops that already drain life). +400 land movement. +300 land movement; trading in your towns counts one extra marketplace. Necromancy raises 5% more. When defending a town, your arrow towers deal 25% more damage. Your troops deal 15% more damage to enemy level 1-3 troops. Your cavalry (charging troops) +15% health. Your troops take 10% less ranged damage.\nTwilight of the gods: each time one of your stacks is wiped out in battle, your other troops get +2 Attack (cumulative).\n\nCombined from Edge of Tyr, Sledge of Svadilfari, Oseberg Cart, Naglfar, Arrow of the Alfar, Eye of Ornlu, Tusk of the Iron Boar, Thundercloud Shawl.\n(The parts are used up when combined.)",
+			"event": "The eight relics join into a cracked horn wound about a broken branch of the World Tree. When Heimdall blows the Gjallarhorn, all nine worlds will burn together."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "RELIC",
+		"value": 45000,
+		"bonuses": {
+			"Tyr_attack": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"valueType": "BASE_NUMBER",
+				"subtype": "attack"
+			},
+			"Tyr_drain": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "lifeDrain",
+				"val": 10,
+				"limiters": [
+					"allOf",
+					"CREATURES_ONLY",
+					[
+						"noneOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "SHOOTER"
+						}
+					],
+					[
+						"noneOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "BATTLE_EVENT_TRIGGER",
+							"bonusSubtype": "lifeDrain",
+							"bonusSourceType": "CREATURE_ABILITY"
+						}
+					]
+				]
+			},
+			"Svadilfari_move": {
+				"type": "MOVEMENT",
+				"val": 400,
+				"valueType": "ADDITIVE_VALUE",
+				"subtype": "heroMovementLand"
+			},
+			"Oseberg_move": {
+				"type": "MOVEMENT",
+				"val": 300,
+				"valueType": "ADDITIVE_VALUE",
+				"subtype": "heroMovementLand"
+			},
+			"Oseberg_market": {
+				"type": "MARKETPLACE_ACCESS",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"propagator": "PLAYER"
+			},
+			"Naglfar_raise": {
+				"type": "UNDEAD_RAISE_PERCENTAGE",
+				"val": 5,
+				"valueType": "BASE_NUMBER"
+			},
+			"AlfarArrow_towers": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomNorRelic",
+				"val": 25,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomNorRelic_alfar",
+				"addInfo": {
+					"mode": "alfar"
+				}
+			},
+			"OrnluEye_mark": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomNorRelic",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomNorRelic_ornlu",
+				"addInfo": {
+					"mode": "ornlu"
+				}
+			},
+			"OrnluEye_hate": {
+				"type": "HATES_TRAIT",
+				"subtype": "AOM_NOR_RL_ORNLU",
+				"val": 15,
+				"valueType": "BASE_NUMBER"
+			},
+			"BoarTusk_hp": {
+				"type": "STACK_HEALTH",
+				"val": 15,
+				"valueType": "PERCENT_TO_BASE",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "JOUSTING"
+					}
+				]
+			},
+			"ThunderShawl_ranged": {
+				"type": "GENERAL_DAMAGE_REDUCTION",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"subtype": "damageTypeRanged"
+			},
+			"fury": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomNorRelic",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomNorRelic_ragnarok",
+				"addInfo": {
+					"mode": "ragnarok"
+				}
+			}
+		},
+		"graphics": {
+			"image": "aom/nor/artifacts/backpack/aomNorRlRagnarok.png",
+			"map": "aom/nor/artifacts/map/aomNorRlRagnarok.json",
+			"scenarioBonus": "aom/nor/artifacts/bonus/aomNorRlRagnarok.png"
+		},
+		"components": [
+			"aomNorRlTyr",
+			"aomNorRlSvadilfari",
+			"aomNorRlOseberg",
+			"aomNorRlNaglfar",
+			"aomNorRlAlfarArrow",
+			"aomNorRlOrnluEye",
+			"aomNorRlBoarTusk",
+			"aomNorRlThunderShawl"
+		],
+		"fusedComponents": true
 	}
 }

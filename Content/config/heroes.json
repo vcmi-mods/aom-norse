@@ -48,7 +48,7 @@
 		"specialty": {
 			"bonuses": {
 				"creative": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorThorHammer",
 					"icon": "aom/nor/abicons/thorHammer.png",
 					"limiters": [
@@ -72,7 +72,7 @@
 					"hidden": true
 				},
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -150,7 +150,7 @@
 		"specialty": {
 			"bonuses": {
 				"favor": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorFavor",
 					"icon": "aom/nor/abicons/favor.png",
 					"limiters": [
@@ -176,7 +176,7 @@
 					}
 				},
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -262,7 +262,7 @@
 			"secondary": "archery",
 			"bonuses": {
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -347,7 +347,7 @@
 		"specialty": {
 			"bonuses": {
 				"favor": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorFavor",
 					"icon": "aom/nor/abicons/favor.png",
 					"limiters": [
@@ -373,7 +373,7 @@
 					}
 				},
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -459,7 +459,7 @@
 			"secondary": "armorer",
 			"bonuses": {
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -545,7 +545,7 @@
 			"secondary": "logistics",
 			"bonuses": {
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -632,7 +632,7 @@
 			"creatureLevel": 5,
 			"bonuses": {
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -717,7 +717,7 @@
 		"specialty": {
 			"bonuses": {
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -822,7 +822,7 @@
 		"specialty": {
 			"bonuses": {
 				"favor": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorFavor",
 					"icon": "aom/nor/abicons/favor.png",
 					"limiters": [
@@ -848,7 +848,7 @@
 					}
 				},
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -947,7 +947,7 @@
 			"secondary": "navigation",
 			"bonuses": {
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -1057,7 +1057,7 @@
 					"val": 3
 				},
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -1156,7 +1156,7 @@
 			"secondary": "mysticism",
 			"bonuses": {
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -1255,7 +1255,7 @@
 			"secondary": "learning",
 			"bonuses": {
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -1354,7 +1354,7 @@
 			"spellFixedAdditive": "haste",
 			"bonuses": {
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -1452,7 +1452,7 @@
 		"specialty": {
 			"bonuses": {
 				"creative": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorLokiIllusion",
 					"icon": "aom/nor/abicons/illusion.png",
 					"limiters": [
@@ -1476,7 +1476,7 @@
 					"hidden": true
 				},
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -1577,7 +1577,7 @@
 					}
 				},
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -1676,7 +1676,7 @@
 			"spellFixedAdditive": "bloodlust",
 			"bonuses": {
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -1774,7 +1774,7 @@
 		"specialty": {
 			"bonuses": {
 				"favor": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorFavor",
 					"icon": "aom/nor/abicons/favor.png",
 					"limiters": [
@@ -1800,7 +1800,7 @@
 					}
 				},
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -1899,7 +1899,7 @@
 			"secondary": "firstAid",
 			"bonuses": {
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -1997,7 +1997,7 @@
 		"specialty": {
 			"bonuses": {
 				"favor": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorFavor",
 					"icon": "aom/nor/abicons/favor.png",
 					"limiters": [
@@ -2023,7 +2023,7 @@
 					}
 				},
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -2122,7 +2122,7 @@
 			"secondary": "intelligence",
 			"bonuses": {
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -2220,7 +2220,7 @@
 		"specialty": {
 			"bonuses": {
 				"creative": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorFreyrBoar",
 					"icon": "aom/nor/abicons/freyrBoar.png",
 					"limiters": [
@@ -2244,7 +2244,7 @@
 					"hidden": true
 				},
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -2337,7 +2337,7 @@
 		"specialty": {
 			"bonuses": {
 				"favor": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorFavor",
 					"icon": "aom/nor/abicons/favor.png",
 					"limiters": [
@@ -2363,7 +2363,7 @@
 					}
 				},
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -2469,7 +2469,7 @@
 					"valueType": "BASE_NUMBER"
 				},
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -2569,7 +2569,7 @@
 		"specialty": {
 			"bonuses": {
 				"favor": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorFavor",
 					"icon": "aom/nor/abicons/favor.png",
 					"limiters": [
@@ -2595,7 +2595,7 @@
 					}
 				},
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -2696,7 +2696,7 @@
 			"secondary": "estates",
 			"bonuses": {
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -2797,7 +2797,7 @@
 			"secondary": "diplomacy",
 			"bonuses": {
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true
@@ -2897,7 +2897,7 @@
 		"specialty": {
 			"bonuses": {
 				"favor": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorFavor",
 					"icon": "aom/nor/abicons/favor.png",
 					"limiters": [
@@ -2923,7 +2923,7 @@
 					}
 				},
 				"warband": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomNorWarband",
 					"val": 1,
 					"hidden": true

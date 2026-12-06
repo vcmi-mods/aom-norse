@@ -1,8 +1,8 @@
 -- Trickster's Illusion: Loki's creative specialty. At battle start an illusion of the enemy stack with the highest total health (level 7 and above excluded) fights for us,
 -- count 10% of that stack + 1% per hero level (at most 35%; none if under 1); the illusion vanishes on any damage. Commanders, capital guardians and war machines are not copied.
--- Setup: COMBAT_EVENT_TRIGGER in the hero specialty (inherited by the whole army and by the illusion too, so it handles "vanish when hurt" itself);
+-- Setup: BATTLE_EVENT_TRIGGER in the hero specialty (inherited by the whole army and by the illusion too, so it handles "vanish when hurt" itself);
 -- the hero level comes from AOM_NOR_HERO_LEVEL (TIMES_HERO_LEVEL) in the same specialty.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
