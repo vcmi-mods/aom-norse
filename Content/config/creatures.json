@@ -1242,6 +1242,10 @@
 		"abilities": {
 			"shooter": {
 				"type": "SHOOTER"
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -1460,6 +1464,10 @@
 				"type": "HP_REGENERATION",
 				"val": 10,
 				"stacking": "aomNorTrollCaveExpHpRegeneration"
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -1684,6 +1692,10 @@
 				"val": 10,
 				"subtype": "damageTypeRanged",
 				"stacking": "aomNorTrollStoneExpGeneralDamageReduction"
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -1901,6 +1913,10 @@
 				"val": 20,
 				"subtype": "slow",
 				"addInfo": 1
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -2165,6 +2181,10 @@
 					}
 				],
 				"hidden": true
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -2360,6 +2380,10 @@
 				"val": 20,
 				"subtype": "slow",
 				"addInfo": 1
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -2568,6 +2592,10 @@
 			"skeletonTarget": {
 				"type": "SKELETON_TRANSFORMER_TARGET",
 				"subtype": "blackKnight",
+				"hidden": true
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
 				"hidden": true
 			}
 		},
@@ -2816,6 +2844,10 @@
 				"type": "SKELETON_TRANSFORMER_TARGET",
 				"subtype": "blackKnight",
 				"hidden": true
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -3027,6 +3059,10 @@
 				"type": "SKELETON_TRANSFORMER_TARGET",
 				"subtype": "blackKnight",
 				"hidden": true
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -3217,6 +3253,10 @@
 				"val": 100,
 				"subtype": "bind",
 				"addInfo": 1
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -3413,6 +3453,10 @@
 			"b1_attacks_all_adjacent": {
 				"type": "ATTACKS_ALL_ADJACENT",
 				"val": 0
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -3610,6 +3654,10 @@
 				"subtype": "aomNorCapsize",
 				"val": 25,
 				"icon": "aom/nor/abicons/capsize.png"
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -3808,6 +3856,10 @@
 			"dragon": {
 				"type": "DRAGON_NATURE",
 				"val": 0
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -4014,6 +4066,10 @@
 			"dragon": {
 				"type": "DRAGON_NATURE",
 				"val": 0
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -4229,6 +4285,10 @@
 			"dragon": {
 				"type": "DRAGON_NATURE",
 				"val": 0
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -4435,6 +4495,10 @@
 					"OPPOSITE_SIDE"
 				],
 				"description": "{Frost Breath}\nAdjacent enemies speed -1\nTitans do not stack"
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -4650,6 +4714,10 @@
 					"turns": 1
 				},
 				"icon": "aom/nor/abicons/frozen.png"
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -4868,6 +4936,10 @@
 					]
 				},
 				"icon": "aom/nor/abicons/burn.png"
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -5053,7 +5125,12 @@
 			"min": 1,
 			"max": 1
 		},
-		"abilities": {},
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		},
 		"graphics": {
 			"animation": "aom/nor/aomNorGullinbursti/battle.json",
 			"map": "aom/nor/aomNorGullinbursti/map.json",
@@ -5112,6 +5189,10 @@
 			"whirl": {
 				"type": "ATTACKS_ALL_ADJACENT",
 				"val": 0
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"aiValue": 951,
@@ -5177,6 +5258,10 @@
 				"val": -25,
 				"subtype": "fire",
 				"description": "{Fears Fire}\nFire spell damage taken +50%\n(plant nature included)"
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"aiValue": 723,
@@ -5256,6 +5341,10 @@
 				"type": "SKELETON_TRANSFORMER_TARGET",
 				"subtype": "boneDragon",
 				"hidden": true
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"aiValue": 7953,
@@ -5333,6 +5422,10 @@
 					]
 				},
 				"icon": "aom/nor/abicons/burn.png"
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"aiValue": 538,
@@ -5484,6 +5577,10 @@
 					}
 				],
 				"hidden": true
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"aiValue": 659,
@@ -5566,6 +5663,10 @@
 					]
 				},
 				"icon": "aom/nor/abicons/burn.png"
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"aiValue": 610,
@@ -5832,6 +5933,10 @@
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"val": 50,
 				"subtype": "damageTypeRanged"
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"aiValue": 3009,
@@ -5904,6 +6009,10 @@
 				"val": -50,
 				"subtype": "fire",
 				"description": "{Fears Fire}\nFire spell damage taken +50%"
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"aiValue": 2991,
@@ -5964,6 +6073,10 @@
 			"crush": {
 				"type": "ENEMY_DEFENCE_REDUCTION",
 				"val": 40
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"aiValue": 7500,
@@ -6044,6 +6157,10 @@
 				"val": -50,
 				"subtype": "water",
 				"description": "{Fears Water}\nTakes +50% water spell dmg"
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"aiValue": 7237,
@@ -6700,10 +6817,17 @@
 				"type": "SKELETON_TRANSFORMER_TARGET",
 				"subtype": "blackKnight",
 				"hidden": true
+			},
+			"mythSlayer": {
+				"type": "HATES_TRAIT",
+				"subtype": "AOM_NOR_MYTH",
+				"val": 50,
+				"description": "{Hersir's Valor}\n+50% damage to myth units",
+				"icon": "aom/nor/abicons/mythSlayer.png"
 			}
 		},
-		"aiValue": 912,
-		"fightValue": 760,
+		"aiValue": 985,
+		"fightValue": 821,
 		"graphics": {
 			"animation": "aom/nor/aomNorJarl/battle.json",
 			"map": "aom/nor/aomNorJarl/map.json",
@@ -6890,6 +7014,10 @@
 			"undead": {
 				"type": "UNDEAD",
 				"val": 0
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"aiValue": 373,
@@ -7100,6 +7228,10 @@
 			"tusk": {
 				"type": "ENEMY_DEFENCE_REDUCTION",
 				"val": 20
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
 			}
 		},
 		"aiValue": 784,
@@ -7295,6 +7427,10 @@
 			"skeletonTarget": {
 				"type": "SKELETON_TRANSFORMER_TARGET",
 				"subtype": "boneDragon",
+				"hidden": true
+			},
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
 				"hidden": true
 			}
 		},

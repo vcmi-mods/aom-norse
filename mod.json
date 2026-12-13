@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.0.37",
+	"version": "0.0.38",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-norse",
 	"modType": "Town",
@@ -34,6 +34,13 @@
 		"0.0.37": [
 			"New: 8 Norse relics from Age of Mythology: Retold (Edge of Tyr, Sledge of Svadilfari, Oseberg Cart, Naglfar, Arrow of the Alfar, Eye of Ornlu, Tusk of the Iron Boar, Thundercloud Shawl), which combine into the artifact Ragnarok",
 			"Updated for the current VCMI 1.8 development builds (December 2026): battle scripts and bonuses use the renamed battle event API (BATTLE_EVENT_TRIGGER, battleEvent); please update VCMI"
+		],
+		"0.0.38": [
+			"New: the Jarl and its upgrades have Hersir's Valor: +50% damage against myth units",
+			"Norse myth units are marked as myth units for the abilities of the other pantheons",
+			"New compatibility submods: myth units of the Atlantean, Aztec, Egyptian, Greek and Shenzhou towns count as myth units for Hersir's Valor (each loads only when that town is enabled)",
+			"The Norse ship is now called the Longship",
+			"The war machine bonuses for the Norse Ballista now also apply to its upgraded form"
 		]
 	},
 	"creatures": [

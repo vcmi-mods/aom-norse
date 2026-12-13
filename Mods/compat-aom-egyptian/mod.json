@@ -1,0 +1,21 @@
+{
+	"language": "english",
+	"name": "Norse: Egyptian myth units",
+	"description": "The Egyptian myth units count as myth units for the Jarl's Hersir's Valor (+50% damage to myth units). Loads only when the Egyptian town is enabled.",
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"depends": [
+		"aom-egyptian"
+	],
+	"creatures": [
+		"config/creatures.json"
+	],
+	"chinese": {
+		"name": "北欧：埃及的神话单位",
+		"description": "埃及的神话兵也算北欧的“神话单位”：首领的赫西尔之勇（打神话单位伤害+50%）对它们生效。埃及启用时才加载。"
+	},
+	"compatibility": {
+		"min": "1.8.0"
+	}
+}

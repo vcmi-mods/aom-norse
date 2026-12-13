@@ -382,5 +382,9 @@
 			"2": "The Eye of Ornlu marks %d enemy stacks of small troops.",
 			"3": "Ragnarok: %d stacks have fallen; the others have +%d Attack."
 		}
+	},
+	"AOM_NOR_MYTH": {
+		"hidden": true,
+		"creatureNature": false
 	}
 }

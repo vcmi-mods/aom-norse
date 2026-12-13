@@ -2,6 +2,7 @@
 	"core:boat": {
 		"types": {
 			"boatAomNorse": {
+				"name": "Longship",
 				"actualAnimation": "aom/nor/boat/aomNorBoat.def",
 				"overlayAnimation": "ABM01_.def",
 				"flagAnimations": [
