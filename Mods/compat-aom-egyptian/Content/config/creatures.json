@@ -1,0 +1,242 @@
+{
+	"aom-egyptian:aomEgyAnubite": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyAnubiteNight": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyAnubiteObsidian": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScorpionMan": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScorpionVenom": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScorpionCarapace": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRoc": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRocStorm": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRocOracle": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScarab": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScarabGold": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScarabCrusher": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyAvenger": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyAvengerBlade": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyAvengerFalcon": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRaHorus": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRaHorusNoon": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRaHorusDusk": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyMinion": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgySphinx": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyPetsuchos": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyMummy": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyPhoenix": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyWarTurtle": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyLeviathan": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyWadjet": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyLeviathanBoss": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgySphinxBoss": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyPetsuchosBoss": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyMummyBoss": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}

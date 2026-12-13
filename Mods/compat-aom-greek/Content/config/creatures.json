@@ -1,0 +1,282 @@
+{
+	"aom-greek:aomGrePegasus": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGrePegasusMessenger": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGrePegasusBridle": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreDryad": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreDryadOak": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreDryadLaurel": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreLion": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreLionGold": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreLionRoar": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreSiren": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreSirenSong": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreSirenFang": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreScylla": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreScyllaSix": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreScyllaReef": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreCerberus": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreCerberusFire": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreCerberusGate": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreShade": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreHarpy": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreLykaon": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreMinotaur": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreCentaur": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreManticore": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreMedusa": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreChimera": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreCyclops": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreHydra": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreCarcinos": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreColossus": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreHippocampus": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreMinotaurBoss": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreHydraBoss": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreCyclopsBoss": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreMedusaBoss": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}

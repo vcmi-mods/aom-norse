@@ -17,7 +17,8 @@
 					"limiters": [
 						{
 							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "aomNorBallista"
+							"creature": "aomNorBallista",
+							"includeUpgrades" : true
 						}
 					],
 					"valueType": "BASE_NUMBER"
@@ -32,7 +33,8 @@
 					"limiters": [
 						{
 							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "aomNorBallista"
+							"creature": "aomNorBallista",
+							"includeUpgrades" : true
 						}
 					],
 					"valueType": "AT_MOST",

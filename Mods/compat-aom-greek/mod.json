@@ -1,0 +1,21 @@
+{
+	"language": "english",
+	"name": "Norse: Greek myth units",
+	"description": "The Greek myth units count as myth units for the Jarl's Hersir's Valor (+50% damage to myth units). Loads only when the Greek town is enabled.",
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"depends": [
+		"aom-greek"
+	],
+	"creatures": [
+		"config/creatures.json"
+	],
+	"chinese": {
+		"name": "北欧：希腊的神话单位",
+		"description": "希腊的神话兵也算北欧的“神话单位”：首领的赫西尔之勇（打神话单位伤害+50%）对它们生效。希腊启用时才加载。"
+	},
+	"compatibility": {
+		"min": "1.8.0"
+	}
+}
