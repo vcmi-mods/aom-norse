@@ -46,13 +46,15 @@ function Script:onRoundStart(server, battle, unit, other)
 	if mine:size() == 0 then return end
 	local left = mine:getBonus(1):getVal() - 1
 	if left <= 0 then
-		swapBack(server, battle, unit)
-		server:refreshBattleUnits(battle)
-		server:appendLog(battle, { append = { "core.bonus.AOM_NOR_FIREWOLF_LOCK.description.3" }, replaceNumbers = { 1 } })
+		-- 2026-12-13 (QA14): the refresh and battle log at the start of the round happen only in the real battle
+		if swapBack(server, battle, unit) and (not server.describeChanges or server:describeChanges()) then
+			server:refreshBattleUnits(battle)
+			server:appendLog(battle, { append = { "core.bonus.AOM_NOR_FIREWOLF_LOCK.description.3" }, replaceNumbers = { 1 } })
+		end
 		return
 	end
 	server:removeUnitBonuses(battle, unit, mine)
-	server:addUnitBonus(battle, unit, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomNorFireWolf", val = left, duration = ENUM.BonusDuration.oneBattle, hidden = true,
+	server:addUnitBonus(battle, unit, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-norse:aomNorFireWolf", val = left, duration = ENUM.BonusDuration.oneBattle, hidden = true,
 		sourceType = ENUM.BonusSource.spellEffect, sourceSecondaryID = 0, stacking = "aomNorFireWolf_wolf", addInfo = { role = "wolf" } }, false)
 end
 

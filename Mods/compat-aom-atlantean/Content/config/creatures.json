@@ -238,13 +238,5 @@
 				"hidden": true
 			}
 		}
-	},
-	"aom-atlantean:kadGuardian_aomAtlantean": {
-		"abilities": {
-			"aomNorMyth": {
-				"type": "AOM_NOR_MYTH",
-				"hidden": true
-			}
-		}
 	}
 }

@@ -330,7 +330,7 @@ function Script:startOfRound(server, battle, unit)
 		server:appendLog(battle, { append = { "core.bonus." .. SOULS .. ".description.9" },
 			replaceNumbers = { souls, self:need(unit, units, calls), calls } })
 	end
-	server:refreshBattleUnits(battle)
+	if real(server) then server:refreshBattleUnits(battle) end      -- 2026-12-13 (QA14): the refresh at the start of the round happens only in the real battle
 end
 
 function Script:onBattleStart(server, battle, unit, other)

@@ -72,9 +72,11 @@ function Script:strike(server, battle, unit, seen)
 	end
 
 	if server:describeChanges() then server:showBattleAnimation(battle, { { unit = best } }, "aom/nor/fx/hxHammer.json", "LIGHTBLT", 1.0, true) end
-	if dmg > 0 then server:damageUnit(battle, best, dmg) end
-	server:refreshBattleUnits(battle)
-	server:appendLog(battle, { append = { logKey }, replaceStrings = { best:getCreature():getNameTextID(best:getCount()) }, replaceNumbers = { dmg } })
+	-- 2026-12-13 (QA14): take the name before the damage; the battle log shows the actual damage from damageUnit (no more than the target's remaining health); no refresh during simulation
+	local bestName = best:getCreature():getNameTextID(best:getCount())
+	if dmg > 0 then dmg = server:damageUnit(battle, best, math.min(dmg, best:getAvailableHealth())) or dmg end
+	if server:describeChanges() then server:refreshBattleUnits(battle) end
+	server:appendLog(battle, { append = { logKey }, replaceStrings = { bestName }, replaceNumbers = { dmg } })
 end
 
 return Script

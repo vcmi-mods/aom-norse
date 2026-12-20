@@ -302,13 +302,5 @@
 				"hidden": true
 			}
 		}
-	},
-	"aom-shenzhou:kadGuardian_aomChinese": {
-		"abilities": {
-			"aomNorMyth": {
-				"type": "AOM_NOR_MYTH",
-				"hidden": true
-			}
-		}
 	}
 }

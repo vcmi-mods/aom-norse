@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.0.38",
+	"version": "0.0.39",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-norse",
 	"modType": "Town",
@@ -41,6 +41,12 @@
 			"New compatibility submods: myth units of the Atlantean, Aztec, Egyptian, Greek and Shenzhou towns count as myth units for Hersir's Valor (each loads only when that town is enabled)",
 			"The Norse ship is now called the Longship",
 			"The war machine bonuses for the Norse Ballista now also apply to its upgraded form"
+		],
+		"0.0.39": [
+			"New optional compatibility submod: Takamagahara myth units count as myth units for Hersir's Valor (loads only when Takamagahara is enabled)",
+			"Battle scripts: damage, healing and counters now use the amounts actually dealt or restored; nothing is shown or logged while the AI simulates; shooters without ammo count as melee units",
+			"The town hall background is a palette image again (fixes a blue strip in the lower left corner)",
+			"Compatibility submods no longer try to edit capital guardians, which are not part of these releases (removes load warnings)"
 		]
 	},
 	"creatures": [

@@ -1,0 +1,266 @@
+{
+	"aom-takamagahara:aomJapJorogumo": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapJorogumoLady": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapTsuchigumo": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKamaitachi": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKamaitachiGale": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKamaitachiTrio": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapUmibozu": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapUmiNyudo": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKuroBozu": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapShinigami": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapShinigamiRevenant": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapShinigamiVengeful": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapAsura": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapAsuraThree": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapAsuraBlaze": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapOrochi": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapOrochiKoshi": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapOrochiMurakumo": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKitsune": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKappa": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapTengu": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapOni": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapYukiOnna": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapWanyudo": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapRaiju": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapOnmoraki": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapHonengyo": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapSojobo": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapShutenDoji": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapMagumo": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKyubi": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapYamata": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapWretch": {
+		"abilities": {
+			"aomNorMyth": {
+				"type": "AOM_NOR_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}

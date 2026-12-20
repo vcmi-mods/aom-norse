@@ -26,7 +26,7 @@ function Script:onRoundStart(server, battle, unit, other)
 	if GAME and GAME.playerIsHuman and GAME:playerIsHuman(battle:getUnitController(unit)) then return end
 	if R:adjacentPart(battle, unit) ~= nil then return end      -- next to the wall: the battle AI casts Ram Strike itself in the ram's turn
 	-- breadth-first walk over accessible hexes, up to the unit's speed
-	local speed = math.max(1, unit:getBonusesValue({ type = "STACKS_SPEED" }))
+	local speed = math.max(1, unit:getMovementRange())      -- 2026-12-13 (QA14): hexes the unit can actually move this round (STACKS_SPEED ignores bind and the like)
 	local start = unit:getPosition()
 	local seen, frontier, goal = { [key(start)] = true }, { start }, nil
 	for _ = 1, speed do
