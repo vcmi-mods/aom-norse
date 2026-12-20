@@ -16,7 +16,7 @@ function Script:applicableTarget(mechanics, problem, target) return true end
 
 local function trigger(server, battle, u, role, left, spellKey, level)
 	server:addUnitBonus(battle, u, {
-		type = "BATTLE_EVENT_TRIGGER", subtype = "aomNorFireWolf", val = left,
+		type = "BATTLE_EVENT_TRIGGER", subtype = "aom-norse:aomNorFireWolf", val = left,
 		duration = ENUM.BonusDuration.oneBattle, hidden = true,
 		sourceType = ENUM.BonusSource.spellEffect, sourceID = spellKey, sourceSecondaryID = level or 0, stacking = "aomNorFireWolf_" .. role,
 		addInfo = { role = role }

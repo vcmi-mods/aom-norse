@@ -20,7 +20,7 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 				if not u:isAlive() then break end
 				if not immune(u, s) then
 					local hp = math.min(math.floor(t.damage * (self.val or 15) / 100), u:getAvailableHealth())
-					if hp > 0 then server:damageUnit(battle, u, hp) total = total + hp end
+					if hp > 0 then total = total + (server:damageUnit(battle, u, hp) or 0) end      -- 2026-12-13 (QA14): use the actual damage from damageUnit
 				end
 			end
 		end
