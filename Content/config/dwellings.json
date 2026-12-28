@@ -1,4 +1,52 @@
 {
+	// Dwellings with several creatures belong here, so that every one of them can be recruited; the entries of the same name under Common only serve old saves
+	"core:creatureGeneratorSpecial": {
+		"types": {
+			"aomNorDwellCamp": {
+				"name": "Viking Camp",
+				"creatures": [
+					[
+						"aomNorHirdman"
+					],
+					[
+						"aomNorHuskarl"
+					],
+					[
+						"aomNorRaider"
+					],
+					[
+						"aomNorJarl"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-norse/aomNorDwellCamp",
+				"sounds": {
+					"ambient": [
+						"LOOPCAMP"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/nor/map/aomNorDwellCamp.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": true
+			}
+		}
+	},
 	"core:creatureGeneratorCommon": {
 		"types": {
 			"aomNorDwell1": {
@@ -266,6 +314,7 @@
 				}
 			},
 			"aomNorDwellCamp": {
+				"rmg": {"value": 999999999, "rarity": 1},
 				"name": "Viking Camp",
 				"creatures": [
 					[
