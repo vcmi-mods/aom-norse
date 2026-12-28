@@ -2,6 +2,10 @@
 
 **神话时代：北欧** — the Norse of *Age of Mythology: Retold* turned into a town for [VCMI](https://vcmi.eu).
 
+![Town](screenshots/01-town.png)
+
+![Creatures and their upgrades](screenshots/03-creatures-high.png)
+
 ## Contents
 
 - 8 dwellings with 24 creature forms: levels 1-5 and 7 each have a base form and two alternative upgrades that can be converted into each other in town; level 6 has two separate lines, the Kraken and Fafnir
