@@ -783,7 +783,7 @@
 			"specialty": {
 				"name": "Favor: Valkyrie",
 				"tooltip": "Favor: Valkyrie",
-				"description": "Favor +1 each round (+1 more after acting); at each threshold a boon:\n{2 pts}: Asgard Valkyries gain Divinity for 2 rounds.\n{4 pts}: Goddess's Tears: all living troops heal 20% health.\n{7 pts}: Raven Omen: whole army morale +1 and Attack +2 for 2 rounds.\n\n{Affinity}: god powers under Odin are stronger; see each spell."
+				"description": "Favor +1 each round (+1 more after acting); at each threshold a boon:\n{2 pts}: Asgard Valkyries gain Divinity for 2 rounds.\n{4 pts}: Goddess's Tears: all living troops heal 20% health (no resurrection).\n{7 pts}: Raven Omen: whole army morale +1 and Attack +2 for 2 rounds.\n\n{Affinity}: god powers under Odin are stronger; see each spell."
 			}
 		},
 		"images": {
@@ -2181,7 +2181,7 @@
 			"specialty": {
 				"name": "Gullinbursti",
 				"tooltip": "Gullinbursti",
-				"description": "At the start of battle Gullinbursti joins in: 1 + hero level ÷ 8 of them; they leave when the battle ends.\n\n{Affinity}: god powers under Freyr are stronger; see each spell."
+				"description": "From hero level 8, Gullinbursti joins in at the start of battle: hero level ÷ 8 of them; they leave when the battle ends.\n\n{Affinity}: god powers under Freyr are stronger; see each spell."
 			}
 		},
 		"images": {
@@ -2298,7 +2298,7 @@
 			"specialty": {
 				"name": "Favor: Axeman",
 				"tooltip": "Favor: Axeman",
-				"description": "Favor +1 each round (+1 more after acting); at each threshold a boon:\n{2 pts}: Throwing Axemen gain Divinity for 2 rounds.\n{4 pts}: Hunter's Eye: Throwing Axemen ranged damage +30% for 2 rounds.\n{7 pts}: Plenty: all living troops heal 30% health.\n\n{Affinity}: god powers under Freyr are stronger; see each spell."
+				"description": "Favor +1 each round (+1 more after acting); at each threshold a boon:\n{2 pts}: Throwing Axemen gain Divinity for 2 rounds.\n{4 pts}: Hunter's Eye: Throwing Axemen ranged damage +30% for 2 rounds.\n{7 pts}: Plenty: all living troops heal 30% health (no resurrection).\n\n{Affinity}: god powers under Freyr are stronger; see each spell."
 			}
 		},
 		"images": {
@@ -2530,7 +2530,7 @@
 			"specialty": {
 				"name": "Favor: Fafnir",
 				"tooltip": "Favor: Fafnir",
-				"description": "Favor +1 each round (+1 more after acting); at each threshold a boon:\n{2 pts}: Fafnirs gain Divinity for 2 rounds.\n{4 pts}: Silent Vengeance: Fafnirs Attack and Defense +4 for 2 rounds.\n{7 pts}: Plenty: all living troops heal 30% health.\n\n{Affinity}: god powers under Freyr are stronger; see each spell."
+				"description": "Favor +1 each round (+1 more after acting); at each threshold a boon:\n{2 pts}: Fafnirs gain Divinity for 2 rounds.\n{4 pts}: Silent Vengeance: Fafnirs Attack and Defense +4 for 2 rounds.\n{7 pts}: Plenty: all living troops heal 30% health (no resurrection).\n\n{Affinity}: god powers under Freyr are stronger; see each spell."
 			}
 		},
 		"images": {
@@ -2858,7 +2858,7 @@
 			"specialty": {
 				"name": "Favor: Berserker",
 				"tooltip": "Favor: Berserker",
-				"description": "Favor +1 each round (+1 more after acting); at each threshold a boon:\n{2 pts}: Viking Berserkers gain Divinity for 2 rounds.\n{4 pts}: Dragon-Slayer's Valor: Viking Berserkers attack one more time this round.\n{7 pts}: Plenty: all living troops heal 30% health.\n\n{Affinity}: god powers under Freyr are stronger; see each spell."
+				"description": "Favor +1 each round (+1 more after acting); at each threshold a boon:\n{2 pts}: Viking Berserkers gain Divinity for 2 rounds.\n{4 pts}: Dragon-Slayer's Valor: Viking Berserkers attack one more time this round.\n{7 pts}: Plenty: all living troops heal 30% health (no resurrection).\n\n{Affinity}: god powers under Freyr are stronger; see each spell."
 			}
 		},
 		"images": {
