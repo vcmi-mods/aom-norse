@@ -9,6 +9,8 @@ local DONE, LEVEL, BOAR = "AOM_NOR_BOAR_DONE", "AOM_NOR_HERO_LEVEL", "aom-norse:
 
 function Script:onBattleStart(server, battle, unit, other)
 	if not unit:isAlive() or unit:copy():isSummoned() then return end
+	local count = math.floor(math.max(1, unit:getBonusesValue({ type = LEVEL })) / (self.per or 8))
+	if count < 1 then return end
 	local side = unit:getSide()
 	local own = battle:getUnitsIf(function(u) return u:getSide() == side end)
 	for _, u in ipairs(own) do
@@ -20,8 +22,6 @@ function Script:onBattleStart(server, battle, unit, other)
 	end
 	local creature = LIBRARY:getCreatureByName(BOAR)
 	if creature == nil then return end
-	local level = math.max(1, unit:getBonusesValue({ type = LEVEL }))
-	local count = 1 + math.floor(level / (self.per or 8))
 	local hex = battle:getAvailableHex(creature, side)
 	if not hex:isValid() then return end
 	server:addUnit(battle, { count = count, type = creature, side = side, position = hex, summoned = true })
