@@ -2119,7 +2119,7 @@
 						"creature": "aomNorWolf"
 					}
 				],
-				"description": "{Pack}\nDamage +15% for each kind\nof wolf adjacent",
+				"description": "{Pack}\nDeals 15% extra damage for each kind of adjacent wolf.",
 				"icon": "aom/nor/abicons/wolfpack.png"
 			},
 			"b2_general_damage_premy": {
@@ -4494,7 +4494,7 @@
 					},
 					"OPPOSITE_SIDE"
 				],
-				"description": "{Frost Breath}\nAdjacent enemies speed -1\nTitans do not stack"
+				"description": "{Frost Breath}\nReduces the Speed of adjacent enemies by 1. Titans do not stack."
 			},
 			"aomNorMyth": {
 				"type": "AOM_NOR_MYTH",
@@ -4704,7 +4704,7 @@
 					},
 					"OPPOSITE_SIDE"
 				],
-				"description": "{Frost Breath}\nAdjacent enemies speed -1\nTitans do not stack"
+				"description": "{Frost Breath}\nReduces the Speed of adjacent enemies by 1. Titans do not stack."
 			},
 			"b2_combat_event_trigger": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4923,7 +4923,7 @@
 					},
 					"OPPOSITE_SIDE"
 				],
-				"description": "{Frost Breath}\nAdjacent enemies speed -1\nTitans do not stack"
+				"description": "{Frost Breath}\nReduces the Speed of adjacent enemies by 1. Titans do not stack."
 			},
 			"b2_combat_event_trigger": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -5257,7 +5257,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"val": -25,
 				"subtype": "fire",
-				"description": "{Fears Fire}\nFire spell damage taken +50%\n(plant nature included)"
+				"description": "{Fears Fire}\nFire Magic spells deal 50% extra damage to this unit."
 			},
 			"aomNorMyth": {
 				"type": "AOM_NOR_MYTH",
@@ -5499,7 +5499,7 @@
 						"creature": "aomNorWolf"
 					}
 				],
-				"description": "{Pack}\nDamage +15% for each kind\nof wolf adjacent",
+				"description": "{Pack}\nDeals 15% extra damage for each kind of adjacent wolf.",
 				"icon": "aom/nor/abicons/wolfpack.png"
 			},
 			"b2_general_damage_premy": {
@@ -6008,7 +6008,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"val": -50,
 				"subtype": "fire",
-				"description": "{Fears Fire}\nFire spell damage taken +50%"
+				"description": "{Fears Fire}\nIncreases Fire spell damage taken by 50%."
 			},
 			"aomNorMyth": {
 				"type": "AOM_NOR_MYTH",
@@ -6156,7 +6156,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"val": -50,
 				"subtype": "water",
-				"description": "{Fears Water}\nTakes +50% water spell dmg"
+				"description": "{Fears Water}\nWater Magic spells deal 50% extra damage to this unit."
 			},
 			"aomNorMyth": {
 				"type": "AOM_NOR_MYTH",
@@ -6811,7 +6811,7 @@
 				"val": 1,
 				"propagator": "ARMY",
 				"stacking": "aomNorJarl",
-				"description": "{Chieftain}\nWhole army morale +1."
+				"description": "{Chieftain}\nIncreases allied morale by 1."
 			},
 			"skeletonTarget": {
 				"type": "SKELETON_TRANSFORMER_TARGET",
@@ -6822,7 +6822,7 @@
 				"type": "HATES_TRAIT",
 				"subtype": "AOM_NOR_MYTH",
 				"val": 50,
-				"description": "{Hersir's Valor}\n+50% damage to myth units",
+				"description": "{Hersir's Valor}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/nor/abicons/mythSlayer.png"
 			}
 		},

@@ -80,7 +80,7 @@
 			}
 		},
 		"basic": {
-			"description": "{Basic Warband Oath}\n\nEinherjar Warband formation effects ×1.25, souls +20%.\nRagnarok can trigger once Odin's Wain lights 7 stars.\n\n {#F800F8|Synergies} \n {#002366|Ymir Frost Giant}: Ymir Frost Giants Attack and Defense +2.\n {#D7D7D7|Leadership}: troops in formation get Morale +1 this round.\n {#D7D7D7|Armorer}: Shield Wall ranged reduction +5% more.\n {#D7D7D7|Soul Offering}: after an offering, troops in formation get Attack +2 this round.",
+			"description": "{Basic Warband Oath}\n\nMultiplies the effects of Einherjar Warband formations by 1.25 and gives 20% more souls.\nRagnarok can trigger once Odin's Wain lights 7 stars.\n\n {#F800F8|Synergies} \n {#002366|Ymir Frost Giant}: increases the Attack and Defense of Ymir Frost Giants by 2.\n {#D7D7D7|Leadership}: increases the morale of troops in formation by 1 this round.\n {#D7D7D7|Armorer}: increases the Shield Wall ranged reduction by 5%.\n {#D7D7D7|Soul Offering}: after an offering, increases the Attack of troops in formation by 2 this round.",
 			"images": {
 				"small": "aom/nor/skills/aomNorOath_basic_32",
 				"medium": "aom/nor/skills/aomNorOath_basic_44",
@@ -96,7 +96,7 @@
 			}
 		},
 		"advanced": {
-			"description": "{Advanced Warband Oath}\n\nEinherjar Warband formation effects ×1.5, souls +40%.\nRagnarok can trigger once Odin's Wain lights 6 stars.\n\n {#F800F8|Synergies} \n {#002366|Ymir Frost Giant}: Ymir Frost Giants Attack and Defense +2.\n {#D7D7D7|Leadership}: troops in formation get Morale +1 this round.\n {#D7D7D7|Armorer}: Shield Wall ranged reduction +5% more.\n {#D7D7D7|Soul Offering}: after an offering, troops in formation get Attack +2 this round.",
+			"description": "{Advanced Warband Oath}\n\nMultiplies the effects of Einherjar Warband formations by 1.5 and gives 40% more souls.\nRagnarok can trigger once Odin's Wain lights 6 stars.\n\n {#F800F8|Synergies} \n {#002366|Ymir Frost Giant}: increases the Attack and Defense of Ymir Frost Giants by 2.\n {#D7D7D7|Leadership}: increases the morale of troops in formation by 1 this round.\n {#D7D7D7|Armorer}: increases the Shield Wall ranged reduction by 5%.\n {#D7D7D7|Soul Offering}: after an offering, increases the Attack of troops in formation by 2 this round.",
 			"images": {
 				"small": "aom/nor/skills/aomNorOath_advanced_32",
 				"medium": "aom/nor/skills/aomNorOath_advanced_44",
@@ -112,7 +112,7 @@
 			}
 		},
 		"expert": {
-			"description": "{Expert Warband Oath}\n\nEinherjar Warband formation effects ×2, souls +60%.\nRagnarok can trigger once Odin's Wain lights 5 stars.\n\n {#F800F8|Synergies} \n {#002366|Ymir Frost Giant}: Ymir Frost Giants Attack and Defense +2.\n {#D7D7D7|Leadership}: troops in formation get Morale +1 this round.\n {#D7D7D7|Armorer}: Shield Wall ranged reduction +5% more.\n {#D7D7D7|Soul Offering}: after an offering, troops in formation get Attack +2 this round.",
+			"description": "{Expert Warband Oath}\n\nMultiplies the effects of Einherjar Warband formations by 2 and gives 60% more souls.\nRagnarok can trigger once Odin's Wain lights 5 stars.\n\n {#F800F8|Synergies} \n {#002366|Ymir Frost Giant}: increases the Attack and Defense of Ymir Frost Giants by 2.\n {#D7D7D7|Leadership}: increases the morale of troops in formation by 1 this round.\n {#D7D7D7|Armorer}: increases the Shield Wall ranged reduction by 5%.\n {#D7D7D7|Soul Offering}: after an offering, increases the Attack of troops in formation by 2 this round.",
 			"images": {
 				"small": "aom/nor/skills/aomNorOath_expert_32",
 				"medium": "aom/nor/skills/aomNorOath_expert_44",
@@ -209,7 +209,7 @@
 			}
 		},
 		"basic": {
-			"description": "{Basic Soul Offering}\n\nWhen the hero casts a Norse god power, it spends souls (up to 25% of a step),\nraising the spell's effect in proportion, up to +15%.\nSpent souls no longer count toward recalls.\n\n {#F800F8|Synergies} \n {#002366|Ginnungagap Titan}: Ginnungagap Titans Attack and Defense +2.\n {#D7D7D7|Sorcery}: effect cap +10% more.\n {#C5FFA5|Ragnarok}: that round, god powers spend no souls and use the cap.\n {#D7D7D7|Warband Oath}: after an offering, troops in formation get Attack +2 this round.",
+			"description": "{Basic Soul Offering}\n\nWhen the hero casts a Norse god power, it spends souls (up to 25% of a step),\nraising the spell's effect in proportion, up to +15%.\nSpent souls no longer count toward recalls.\n\n {#F800F8|Synergies} \n {#002366|Ginnungagap Titan}: increases the Attack and Defense of Ginnungagap Titans by 2.\n {#D7D7D7|Sorcery}: increases the effect cap by 10%.\n {#C5FFA5|Ragnarok}: that round, god powers spend no souls and use the cap.\n {#D7D7D7|Warband Oath}: after an offering, increases the Attack of troops in formation by 2 this round.",
 			"images": {
 				"small": "aom/nor/skills/aomNorSacrifice_basic_32",
 				"medium": "aom/nor/skills/aomNorSacrifice_basic_44",
@@ -225,7 +225,7 @@
 			}
 		},
 		"advanced": {
-			"description": "{Advanced Soul Offering}\n\nWhen the hero casts a Norse god power, it spends souls (up to 50% of a step),\nraising the spell's effect in proportion, up to +30%.\nSpent souls no longer count toward recalls.\n\n {#F800F8|Synergies} \n {#002366|Ginnungagap Titan}: Ginnungagap Titans Attack and Defense +2.\n {#D7D7D7|Sorcery}: effect cap +10% more.\n {#C5FFA5|Ragnarok}: that round, god powers spend no souls and use the cap.\n {#D7D7D7|Warband Oath}: after an offering, troops in formation get Attack +2 this round.",
+			"description": "{Advanced Soul Offering}\n\nWhen the hero casts a Norse god power, it spends souls (up to 50% of a step),\nraising the spell's effect in proportion, up to +30%.\nSpent souls no longer count toward recalls.\n\n {#F800F8|Synergies} \n {#002366|Ginnungagap Titan}: increases the Attack and Defense of Ginnungagap Titans by 2.\n {#D7D7D7|Sorcery}: increases the effect cap by 10%.\n {#C5FFA5|Ragnarok}: that round, god powers spend no souls and use the cap.\n {#D7D7D7|Warband Oath}: after an offering, increases the Attack of troops in formation by 2 this round.",
 			"images": {
 				"small": "aom/nor/skills/aomNorSacrifice_advanced_32",
 				"medium": "aom/nor/skills/aomNorSacrifice_advanced_44",
@@ -241,7 +241,7 @@
 			}
 		},
 		"expert": {
-			"description": "{Expert Soul Offering}\n\nWhen the hero casts a Norse god power, it spends souls (up to 75% of a step),\nraising the spell's effect in proportion, up to +45%.\nSpent souls no longer count toward recalls.\n\n {#F800F8|Synergies} \n {#002366|Ginnungagap Titan}: Ginnungagap Titans Attack and Defense +2.\n {#D7D7D7|Sorcery}: effect cap +10% more.\n {#C5FFA5|Ragnarok}: that round, god powers spend no souls and use the cap.\n {#D7D7D7|Warband Oath}: after an offering, troops in formation get Attack +2 this round.",
+			"description": "{Expert Soul Offering}\n\nWhen the hero casts a Norse god power, it spends souls (up to 75% of a step),\nraising the spell's effect in proportion, up to +45%.\nSpent souls no longer count toward recalls.\n\n {#F800F8|Synergies} \n {#002366|Ginnungagap Titan}: increases the Attack and Defense of Ginnungagap Titans by 2.\n {#D7D7D7|Sorcery}: increases the effect cap by 10%.\n {#C5FFA5|Ragnarok}: that round, god powers spend no souls and use the cap.\n {#D7D7D7|Warband Oath}: after an offering, increases the Attack of troops in formation by 2 this round.",
 			"images": {
 				"small": "aom/nor/skills/aomNorSacrifice_expert_32",
 				"medium": "aom/nor/skills/aomNorSacrifice_expert_44",
