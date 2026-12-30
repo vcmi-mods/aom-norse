@@ -2,7 +2,7 @@
 	"AOM_NOR_RAGE": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Rage}\nAttack +${val}%.",
+		"description": "{Rage}\nIncreases Attack by ${val}%.",
 		"valueDescriptions": {
 			"1": "%s flies into a rage, Attack +%d%."
 		},
@@ -43,7 +43,7 @@
 	"AOM_NOR_FAVOR": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Favor}\n${val} pts, +1/rnd +1 acting\nBoon at 2/4/7 points",
+		"description": "{Favor}\nYou have ${val} Favor. Gains 1 every round and 1 for acting. Boons at 2, 4 and 7.",
 		"valueDescriptions": {
 			"1": "%s gains Divinity: ignores 15% of target Defense for 2 rounds (%d Favor).",
 			"21": "Forseti grants %s the Healing Spring: fully healed (%d Favor).",
@@ -67,7 +67,7 @@
 	"AOM_NOR_DIVINITY": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Divinity}\nIgnores 15% target Defense",
+		"description": "{Divinity}\nWhen attacking, ignores 15% of the defender's Defense skill.",
 		"graphics": {
 			"icon": "aom/nor/abicons/divinity.png"
 		}
@@ -119,7 +119,7 @@
 	"AOM_NOR_ILLUSION": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Illusion}\nLoki's illusion; vanishes at the end\nof any action that damages it",
+		"description": "{Illusion}\nLoki's illusion. Vanishes at the end of any action that damages it.",
 		"valueDescriptions": {
 			"1": "Loki's trick: an illusion of %s (%d) joins the battle.",
 			"2": "The illusion of %s is damaged and vanishes."
@@ -166,7 +166,7 @@
 	"AOM_NOR_SOULS": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Souls}\n${val} stored; a full step\nrecalls Einherjar (max 3)",
+		"description": "{Souls}\nHas ${val} souls stored. Enough of them recall Einherjar, up to 3 times.",
 		"valueDescriptions": {
 			"1": "Valhalla recalls %s (%d).",
 			"2": "Ragnarok: Valhalla recalls %s (%d).",
@@ -179,7 +179,7 @@
 	"AOM_NOR_STARS": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Odin's Wain}\n${val} stars, souls +5% each\nAll lit: Ragnarok round 7+",
+		"description": "{Odin's Wain}\n${val} stars are lit, each granting +5% souls. All stars bring Ragnarok from round 7.",
 		"valueDescriptions": {
 			"1": "Odin's Wain lights %d stars.",
 			"2": "Odin's Wain lights %d stars: Ragnarok falls in round %d.",
@@ -199,7 +199,7 @@
 	"AOM_NOR_SHIELDWALL": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Shield Wall}\nIn formation with warband:\nranged damage -${val}%",
+		"description": "{Shield Wall}\nIn formation. Reduces physical damage from ranged attacks by ${val}%.",
 		"valueDescriptions": {
 			"1": "Warband formations: %d Shield Wall, %d Svinfylking."
 		},
@@ -210,7 +210,7 @@
 	"AOM_NOR_SVINFYLKING": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Svinfylking}\nAllies on both rear corners:\nmelee damage +${val}%",
+		"description": "{Svinfylking}\nWith allies on both rear corners, deals ${val}% extra melee damage.",
 		"graphics": {
 			"icon": "aom/nor/abicons/svinfylking.png"
 		}
@@ -267,7 +267,7 @@
 	"AOM_NOR_RAM": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Ram Strike}\nIn sieges rams adjacent\ngate, wall, tower or keep",
+		"description": "{Ram Strike}\nIn sieges rams adjacent gate, wall, tower or keep.",
 		"graphics": {
 			"icon": "aom/nor/ram/bonusIcon.png"
 		},
@@ -293,7 +293,7 @@
 	},
 	"AOM_NOR_GATE": {
 		"hidden": true,
-		"description": "{Gate of the Nine Worlds}\nEach round start, the next\ngiant comes to your side",
+		"description": "{Gate of the Nine Worlds}\nEach round start, the next giant comes to your side.",
 		"valueDescriptions": {
 			"1": "Gate of the Nine Worlds: %s steps through the gate (%d)."
 		}
@@ -310,7 +310,7 @@
 	"AOM_NOR_RUNE": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Runes}\n${val} runes\nAtt/Def +${val}",
+		"description": "{Runes}\nHas ${val} runes. Increases Attack and Defense by ${val}.",
 		"graphics": {
 			"icon": "aom/nor/abicons/rune.png"
 		},
@@ -321,7 +321,7 @@
 	"AOM_NOR_DUSK": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Twilight Valor}\nA comrade fell: Morale +1,\nAttack +${val}",
+		"description": "{Twilight Valor}\nA comrade has fallen. Increases morale by 1 and Attack by ${val}.",
 		"graphics": {
 			"icon": "aom/nor/abicons/dusk.png"
 		},

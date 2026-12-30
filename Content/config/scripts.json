@@ -13,7 +13,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Rage}\nAtt +${val}% below half HP"
+		"description": "{Rage}\nIncreases Attack by ${val}% below half health."
 	},
 	"aomNorCapsize": {
 		"implements": "battleEvent",
@@ -25,7 +25,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Capsize}\n+${val}% dmg vs two-hex foes"
+		"description": "{Capsize}\nDeals ${val}% extra damage to two-hex units."
 	},
 	"aomMend": {
 		"implements": "battleEvent",
@@ -44,7 +44,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Mend}\nRound start: heals each\nadjacent ally ${val} HP"
+		"description": "{Mend}\nHeals adjacent allies by ${val} hit points every round."
 	},
 	"aomNorBurn": {
 		"implements": "battleEvent",
@@ -63,7 +63,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Elemental Burn}\nTarget takes ${val}% of hit\nagain as elemental damage"
+		"description": "{Elemental Burn}\nTarget takes ${val}% of hit again as elemental damage."
 	},
 	"aomNorFreeze": {
 		"implements": "battleEvent",
@@ -79,7 +79,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Freezing Strike}\nOnce per battle, freezes\nthe attacked target 1 round"
+		"description": "{Freezing Strike}\nOnce per battle, freezes the attacked target 1 round."
 	},
 	"aomNorFavor": {
 		"implements": "battleEvent",
@@ -104,7 +104,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Favor}\n+${val}/round, +1 on acting\nA boon at 2/4/7 points"
+		"description": "{Favor}\nGains ${val} Favor every round and 1 for acting. Grants boons at 2, 4 and 7 Favor."
 	},
 	"aomNorThorHammer": {
 		"implements": "battleEvent",
@@ -123,7 +123,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Thor's Hammer}\nStrikes strongest foe each\nround: 30 + hero level × 10"
+		"description": "{Thor's Hammer}\nEach round strikes the strongest enemy for 30 damage, plus 10 per hero level."
 	},
 	"aomNorLokiIllusion": {
 		"implements": "battleEvent",
@@ -145,7 +145,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Trickster's Illusion}\nCopies strongest foe stack;\nvanishes when hit"
+		"description": "{Trickster's Illusion}\nCopies the strongest enemy stack. The illusion vanishes when hit."
 	},
 	"aomNorFreyrBoar": {
 		"implements": "battleEvent",
@@ -161,7 +161,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Golden Boar}\nGullinbursti joins you\nat the start of battle"
+		"description": "{Golden Boar}\nGullinbursti joins you at the start of battle."
 	},
 	"aomNorWarband": {
 		"implements": "battleEvent",
@@ -177,7 +177,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Einherjar Warband}\nFormations: Shield Wall/Svin\nLosses store souls"
+		"description": "{Einherjar Warband}\nAllies in formation gain Shield Wall or Svinfylking. Losses store souls."
 	},
 	"aomNorSacrifice": {
 		"implements": "spellEffect",
@@ -304,7 +304,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Divine Site}\nRound effect of Healing\nSpring and Spectral Bastion"
+		"description": "{Divine Site}\nRound effect of Healing Spring and Spectral Bastion."
 	},
 	"aomNorFireWolf": {
 		"implements": "battleEvent",
@@ -320,7 +320,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Fenrir's Fire}\nA fire wolf while\nFenrir's Inferno burns"
+		"description": "{Fenrir's Fire}\nA fire wolf while Fenrir's Inferno burns."
 	},
 	"aomNorDot": {
 		"implements": "battleEvent",
@@ -336,7 +336,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Lingering Damage}\nTakes ${val} damage\nat the start of each round"
+		"description": "{Lingering Damage}\nTakes ${val} damage at the start of each round."
 	},
 	"aomNorRam": {
 		"implements": "spellEffect",
@@ -359,7 +359,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Ram Strike}\nIn sieges rams adjacent\ngate, wall, tower or keep"
+		"description": "{Ram Strike}\nIn sieges rams adjacent gate, wall, tower or keep."
 	},
 	"aomNorRamAI": {
 		"implements": "battleEvent",
@@ -370,7 +370,7 @@
 			"type": "object",
 			"additionalProperties": true
 		},
-		"description": "{Battering Ram (AI)}\nAI ram walks to the wall\neach round and rams it"
+		"description": "{Battering Ram (AI)}\nAI ram walks to the wall each round and rams it."
 	},
 	"aomNorFx": {
 		"implements": "spellEffect",
@@ -390,7 +390,7 @@
 			"type": "object",
 			"additionalProperties": false
 		},
-		"description": "{Gate of the Nine Worlds}\nEach round start, the next\ngiant comes to your side"
+		"description": "{Gate of the Nine Worlds}\nEach round start, the next giant comes to your side."
 	},
 	"aomNorGateCast": {
 		"implements": "spellEffect",
@@ -415,7 +415,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Rune Forging}\nRunes a melee stack/round\nAtt/Def +${val}, max ${max}"
+		"description": "{Rune Forging}\nEach round carves runes on a melee unit, granting +${val} Attack and Defense, up to ${max}."
 	},
 	"aomNorDusk": {
 		"implements": "battleEvent",
@@ -434,7 +434,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Twilight Valor}\nAlly dies: Morale +${val},\nAtt +${attack} ${turns} rnds"
+		"description": "{Twilight Valor}\nWhen an ally dies, grants +${val} morale and +${attack} Attack for ${turns} rounds."
 	},
 	"aomNorNest": {
 		"implements": "battleEvent",
@@ -453,7 +453,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Return to Nest}\nWiped out: back next round\n${val}x/battle w/ commander"
+		"description": "{Return to Nest}\nWith a commander, returns the round after it is destroyed, ${val} time(s) per battle."
 	},
 	"aomNorRelic": {
 		"implements": "battleEvent",
@@ -469,6 +469,6 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Relic}\nBattle effects of the\nRagnarok pieces"
+		"description": "{Relic}\nBattle effects of the Ragnarok pieces."
 	}
 }
