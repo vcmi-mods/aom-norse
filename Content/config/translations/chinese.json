@@ -428,7 +428,7 @@
 	"creatures.aom-norse.aomNorWolfPackFire.description": "芬里尔的火焰附在芬里斯狼群身上，化成一头燃烧的巨狼。只在法术“芬里火海”持续时出现，结束后变回芬里斯狼群。",
 	"creatures.aom-norse.aomNorWolfPackFire.name.plural": "火芬里斯狼群",
 	"creatures.aom-norse.aomNorWolfPackFire.name.singular": "火芬里斯狼群",
-	"faction.aom-norse.aomNorse.description": "{北欧}\n种族阵营： 中立，混乱\n种族地形： 雪地\n所在地： 恩洛斯大陆-北方峡湾\n北欧人住在冰原与峡湾之间的长屋村寨里，敬奉奥丁、索尔、洛基和弗雷四位主神。他们的狂战士和掷斧兵组成战帮，巨魔、冬狼和巨人在山间出没，女武神从英灵殿降下，把战死的勇士带回众神身边。每座村寨都在等待诸神黄昏，好让英灵们在最后一战里再站起来。",
+	"faction.aom-norse.aomNorse.description": "{北欧}\n种族阵营： 中立，混乱\n种族地形： 雪地\n所在地： 恩洛斯大陆-北方峡湾\n北欧人住在冰原与峡湾之间的长屋村寨里，敬奉奥丁、索尔、洛基和弗雷四位主神。他们的狂战士和掷斧兵组成战帮，巨魔、冬狼和巨人在山间出没，女武神从英灵殿降下，把战死的勇士带回众神身边。每座村寨都在等待诸神黄昏，好让英灵们在最后一战里再站起来。\n\n{玩法}：北欧英雄带领英灵战帮。狂战士和掷斧兵彼此相邻时少受远程伤害，身后有友军的部队近战伤害更高。双方的伤亡都会计入英灵，攒满一档就召来一队英灵战士助战，每场最多3次。详见游戏内百科（F1）。",
 	"faction.aom-norse.aomNorse.name": "北欧",
 	"faction.aom-norse.aomNorse.randomName.0": "乌普萨拉",
 	"faction.aom-norse.aomNorse.randomName.1": "海泽比",
