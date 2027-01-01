@@ -1,7 +1,7 @@
 {
 	"aomNorse": {
 		"name": "Norse",
-		"description": "{Norse}\nAlignment: Neutral, Chaotic\nNative terrain: Snow\nLocation: the northern fjords of Enroth\nThe Norse live in longhouse villages between the ice fields and the fjords, and worship four high gods: Odin, Thor, Loki and Freyr. Their berserkers and axemen fight together as warbands; trolls, winter wolves and giants roam the mountains, and valkyries descend from Valhalla to carry fallen warriors back to the gods. Every village awaits Ragnarok, when the Einherjar will rise again for the last battle.",
+		"description": "{Norse}\nAlignment: Neutral, Chaotic\nNative terrain: Snow\nLocation: the northern fjords of Enroth\nThe Norse live in longhouse villages between the ice fields and the fjords, and worship four high gods: Odin, Thor, Loki and Freyr. Their berserkers and axemen fight together as warbands; trolls, winter wolves and giants roam the mountains, and valkyries descend from Valhalla to carry fallen warriors back to the gods. Every village awaits Ragnarok, when the Einherjar will rise again for the last battle.\n\n{How to play}: Norse heroes lead an Einherjar Warband. Berserkers and axemen placed next to each other take less ranged damage, and stacks with allies behind them deal more melee damage. Losses on both sides give souls, and enough souls call a stack of Einherjar to fight for you, up to 3 times per battle. The in-game wiki (F1) has a full page.",
 		"alignment": "neutral",
 		"nativeTerrain": [
 			"snow"
@@ -500,7 +500,7 @@
 					"cost": {
 						"gold": 1500,
 						"ore": 5,
-						"crystal": 2
+						"mercury": 2
 					},
 					"requires": [
 						"allOf",
@@ -518,7 +518,7 @@
 					"cost": {
 						"gold": 1500,
 						"ore": 5,
-						"crystal": 2
+						"mercury": 2
 					},
 					"upgrades": "dwellingLvl3"
 				},
@@ -528,7 +528,7 @@
 					"cost": {
 						"gold": 1500,
 						"ore": 5,
-						"crystal": 2
+						"mercury": 2
 					},
 					"upgrades": "dwellingUpLvl3",
 					"mode": "auto"
@@ -539,7 +539,7 @@
 					"cost": {
 						"gold": 2000,
 						"wood": 5,
-						"crystal": 3
+						"sulfur": 3
 					},
 					"requires": [
 						"allOf",
@@ -557,7 +557,7 @@
 					"cost": {
 						"gold": 2000,
 						"wood": 5,
-						"crystal": 3
+						"sulfur": 3
 					},
 					"upgrades": "dwellingLvl4"
 				},
@@ -567,7 +567,7 @@
 					"cost": {
 						"gold": 2000,
 						"wood": 5,
-						"crystal": 3
+						"sulfur": 3
 					},
 					"upgrades": "dwellingUpLvl4",
 					"mode": "auto"
@@ -618,7 +618,7 @@
 					"cost": {
 						"gold": 5000,
 						"ore": 20,
-						"crystal": 5
+						"gems": 5
 					},
 					"requires": [
 						"allOf",
@@ -636,7 +636,7 @@
 					"cost": {
 						"gold": 6000,
 						"ore": 10,
-						"crystal": 10
+						"gems": 10
 					},
 					"upgrades": "dwellingLvl6"
 				},
@@ -646,7 +646,7 @@
 					"cost": {
 						"gold": 6000,
 						"ore": 10,
-						"crystal": 10
+						"gems": 10
 					},
 					"upgrades": "dwellingUpLvl6",
 					"mode": "auto"
@@ -675,7 +675,8 @@
 					"cost": {
 						"gold": 6000,
 						"ore": 10,
-						"crystal": 10
+						"mercury": 5,
+						"crystal": 5
 					},
 					"upgrades": "dwellingLvl7"
 				},
@@ -685,7 +686,8 @@
 					"cost": {
 						"gold": 6000,
 						"ore": 10,
-						"crystal": 10
+						"sulfur": 5,
+						"crystal": 5
 					},
 					"upgrades": "dwellingUpLvl7",
 					"mode": "auto"
